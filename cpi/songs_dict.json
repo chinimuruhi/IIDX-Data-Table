@@ -11093,31 +11093,6 @@
 		},
 		"cpi_id": "402"
 	},
-	"2886": {
-		"A": {
-			"clear": {
-				"cpi_value": 1652.72,
-				"kojinsa_value": 119.91
-			},
-			"easy": {
-				"cpi_value": 1576.38,
-				"kojinsa_value": 143.48
-			},
-			"exh": {
-				"cpi_value": 2026.26,
-				"kojinsa_value": 140.21
-			},
-			"fc": {
-				"cpi_value": 2595.81,
-				"kojinsa_value": 179.2
-			},
-			"hard": {
-				"cpi_value": 1693.79,
-				"kojinsa_value": 99.61
-			}
-		},
-		"cpi_id": "401"
-	},
 	"2891": {
 		"A": {
 			"clear": {
@@ -15389,6 +15364,31 @@
 			}
 		},
 		"cpi_id": "415"
+	},
+	"102886": {
+		"A": {
+			"clear": {
+				"cpi_value": 1652.72,
+				"kojinsa_value": 119.91
+			},
+			"easy": {
+				"cpi_value": 1576.38,
+				"kojinsa_value": 143.48
+			},
+			"exh": {
+				"cpi_value": 2026.26,
+				"kojinsa_value": 140.21
+			},
+			"fc": {
+				"cpi_value": 2595.81,
+				"kojinsa_value": 179.2
+			},
+			"hard": {
+				"cpi_value": 1693.79,
+				"kojinsa_value": 99.61
+			}
+		},
+		"cpi_id": "401"
 	},
 	"104060": {
 		"A": {

@@ -5819,10 +5819,6 @@
 		"in_leggendaria": false,
 		"label": 2
 	},
-	"2886": {
-		"in_leggendaria": false,
-		"label": 2
-	},
 	"2887": {
 		"in_leggendaria": false,
 		"label": 30
@@ -7590,6 +7586,10 @@
 	"102868": {
 		"in_leggendaria": false,
 		"label": 27
+	},
+	"102886": {
+		"in_leggendaria": false,
+		"label": 2
 	},
 	"104060": {
 		"in_leggendaria": false,
