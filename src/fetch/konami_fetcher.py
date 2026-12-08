@@ -1,6 +1,7 @@
 from common.utility import utility
 from bs4 import BeautifulSoup
 import os
+import re
 import asyncio
 
 class konami_data:
@@ -25,6 +26,8 @@ class konami_data:
     _PACK_MUSIC_LIST = 'pac'
     _PACK_HEADER = '楽曲パック'
     _LEGGENDARIA_MUSIC_LIST = 'leg'
+    # LEGGENDARIAがSP/DPの片方にしかない曲は「曲名 (SP LEGGENDARIA)」の形式で記載される
+    _LEGGENDARIA_SUFFIX_PATTERN = re.compile(r'^(.*?)\s*\((SP|DP) LEGGENDARIA\)$')
     _NEWSONG_MUSIC_LIST = 'newsong'
     _PACK_PREFIX = 'beatmania IIDX INFINITAS '
 
@@ -56,20 +59,24 @@ class konami_data:
                     continue
                 label =self._get_label_id(data[id]['label'])
                 label_str = label
-                if 'in_leggendaria' in data[id]:
-                    in_leggendaria = data[id]['in_leggendaria']
-                else:
-                    in_leggendaria = False
+                in_leggendaria_sp = data[id].get('in_leggendaria_sp', False)
+                in_leggendaria_dp = data[id].get('in_leggendaria_dp', False)
+                # SP/DPのどちらかにLEGGENDARIAがあればTrue
+                in_leggendaria = in_leggendaria_sp or in_leggendaria_dp
                 if not id_str in song_to_label:
                     song_to_label[id_str] = {}
                 song_to_label[id_str]['label'] = label
                 song_to_label[id_str]['in_leggendaria'] = in_leggendaria
+                song_to_label[id_str]['in_leggendaria_sp'] = in_leggendaria_sp
+                song_to_label[id_str]['in_leggendaria_dp'] = in_leggendaria_dp
                 if not label_str in label_to_songs:
                     label_to_songs[label_str] = []
                 label_to_songs[label_str].append(
                     {
                         'id': id,
-                        'in_leggendaria': in_leggendaria
+                        'in_leggendaria': in_leggendaria,
+                        'in_leggendaria_sp': in_leggendaria_sp,
+                        'in_leggendaria_dp': in_leggendaria_dp
                     }
                 )
             # ファイルへ保存
@@ -116,11 +123,21 @@ class konami_data:
                                 result[id]['label'] = label
                 elif label == self._LEGGENDARIA_MUSIC_LIST:
                     # LEGGENDARIAの場合
-                    songs = self._table_to_music_id_list(music_list_div.find('table'), textage_data)
-                    for id in songs:
+                    for title in self._table_to_title_list(music_list_div.find('table')):
+                        # 「(SP LEGGENDARIA)」「(DP LEGGENDARIA)」の記載がなければSP/DP両方に存在する
+                        match = self._LEGGENDARIA_SUFFIX_PATTERN.match(title)
+                        if match:
+                            title = match.group(1)
+                            in_sp = match.group(2) == 'SP'
+                            in_dp = match.group(2) == 'DP'
+                        else:
+                            in_sp = True
+                            in_dp = True
+                        id = self._title_to_music_id(title, textage_data)
                         if not id in result:
                             result[id] = {}
-                        result[id]['in_leggendaria'] = True
+                        result[id]['in_leggendaria_sp'] = result[id].get('in_leggendaria_sp', False) or in_sp
+                        result[id]['in_leggendaria_dp'] = result[id].get('in_leggendaria_dp', False) or in_dp
                 else:
                     # その他の場合
                     songs = self._table_to_music_id_list(music_list_div.find('table'), textage_data)
@@ -185,14 +202,20 @@ class konami_data:
     
     # tableから曲のIDを抽出する
     def _table_to_music_id_list(self, table, textage_data):
-        rows = table.find_all('tr')
+        return [self._title_to_music_id(title, textage_data) for title in self._table_to_title_list(table)]
+
+    # tableから曲名を抽出する
+    def _table_to_title_list(self, table):
         result = []
-        for row in rows:
+        for row in table.find_all('tr'):
             cols = row.find_all('td')
             if len(cols) == 2:
-                title = cols[0].get_text(strip=True)
-                id = textage_data.get_song_id(title, prefer_inf=True)
-                if id == -1:
-                    self._logging.error('[konami]:'+ title)
-                result.append(id)
+                result.append(cols[0].get_text(strip=True))
         return result
+
+    # 曲名から曲のIDを取得する(INFINITASのデータのため、同名曲はINF収録の曲を優先する)
+    def _title_to_music_id(self, title, textage_data):
+        id = textage_data.get_song_id(title, prefer_inf=True)
+        if id == -1:
+            self._logging.error('[konami]:'+ title)
+        return id
