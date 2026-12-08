@@ -1,0 +1,16 @@
+[project]
+name = "iidx-data-table"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiohttp>=3.13.5",
+    "beautifulsoup4>=4.14.3",
+    "dotenv>=0.9.9",
+    "google-api-python-client>=2.194.0",
+    "gspread>=6.2.1",
+    "gspread-formatting>=1.2.1",
+    "packaging>=26.2",
+    "requests>=2.33.1",
+]
