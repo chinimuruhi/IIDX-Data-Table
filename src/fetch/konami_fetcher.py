@@ -191,7 +191,7 @@ class konami_data:
             cols = row.find_all('td')
             if len(cols) == 2:
                 title = cols[0].get_text(strip=True)
-                id = textage_data.get_song_id(title)
+                id = textage_data.get_song_id(title, prefer_inf=True)
                 if id == -1:
                     self._logging.error('[konami]:'+ title)
                 result.append(id)

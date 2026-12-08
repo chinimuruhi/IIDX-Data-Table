@@ -38,7 +38,8 @@
         </div>
         <div class="section-content">
             <p>IIDX関連のデータを<a href="https://github.com/chinimuruhi/IIDX-Data-Table" target="_blank">GitHub Actions</a>で定期的にクローリングを行っております。<br>
-            それぞれの曲に一意となるIDを振り分けています。<a href="./manual/replace-characters.json">文字の置き換えリスト</a>に従って置き換えを行った結果を処理済み曲名としており、<a href="./textage/reverse-normalized-title.json">処理済み曲名逆引き</a>からIDを割り出す使用法を想定しています。</p>
+            それぞれの曲に一意となるIDを振り分けています。<a href="./manual/replace-characters.json">文字の置き換えリスト</a>に従って置き換えを行った結果を処理済み曲名としており、<a href="./textage/reverse-normalized-title.json">処理済み曲名逆引き</a>からIDを割り出す使用法を想定しています。<br>
+            同名曲が複数存在する場合、<a href="./textage/reverse-normalized-title.json">処理済み曲名逆引き</a>はAC収録曲を、<a href="./textage/reverse-normalized-title_inf.json">処理済み曲名逆引き(INFINITAS収録優先)</a>はINFINITAS収録曲を優先して登録しています。</p>
         </div>
         <div class="section-title">
             <h2>注意点</h2>
@@ -67,7 +68,8 @@
                 <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/chart-info.json">譜面情報</a></span></li>
                 <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/chart-info.json.gz">譜面情報(gz)</a></span></li>
                 <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/normalized-title.json">処理済み曲名</a></span></li>
-                <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/reverse-normalized-title.json">処理済み曲名逆引き</a></span></li>
+                <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/reverse-normalized-title.json">処理済み曲名逆引き(AC収録優先)</a></span></li>
+                <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/reverse-normalized-title_inf.json">処理済み曲名逆引き(INFINITAS収録優先)</a></span></li>
                 <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/version.json">バージョン</a></span></li>
                 <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/all.json">全体情報</a></span></li>
                 <li class="list-group-item"><span class="list-group-item-heading"><a href="./textage/all.json.gz">全体情報(gz)</a></span></li>

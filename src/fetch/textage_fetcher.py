@@ -13,6 +13,7 @@ class textage_data:
     # ファイル名
     _FILES = {
         'reverse-normalized-title': 'reverse-normalized-title.json',
+        'reverse-normalized-title-inf': 'reverse-normalized-title_inf.json',
         'normalized-title': 'normalized-title.json',
         'title': 'title.json',
         'reverse-textage-tag': 'reverse-textage-tag.json',
@@ -26,6 +27,18 @@ class textage_data:
         'all':'all.json',
         'all-gz':'all.json.gz'
     }
+    # titletbl/actblから生成し、初期化時に読み込むファイル
+    _TITLETBL_FILES = [
+        'reverse-normalized-title',
+        'reverse-normalized-title-inf',
+        'reverse-textage-tag',
+        'all',
+        'normalized-title',
+        'title',
+        'textage-tag',
+        'song-info',
+        'chart-info'
+    ]
     # データ取得先
     _URLS={
         'titletbl': 'https://textage.cc/score/titletbl.js',
@@ -88,6 +101,13 @@ class textage_data:
     # titletbl空のデータ取得
     async def _init_titletbl(self):
         self._logging.debug('init titletbl')
+        # 読み込むファイルが1つでも存在しない場合は、全曲を再処理するためにtitletbl/actblを強制的に再取得する
+        missing_files = [self._FILES[name] for name in self._TITLETBL_FILES if not os.path.exists(os.path.join(self._FILE_PATH, self._FILES[name]))]
+        if missing_files:
+            self._logging.info(', '.join(missing_files) + ' is not found. Force fetching titletbl and actbl.')
+            titletbl_header = {}
+        else:
+            titletbl_header = self._lastmodified_header
         # ファイル読み込みとfetch
         results = await asyncio.gather(
             utility.load_from_file(os.path.join(self._FILE_PATH, self._FILES['reverse-normalized-title'])),
@@ -98,10 +118,14 @@ class textage_data:
             utility.load_from_file(os.path.join(self._FILE_PATH, self._FILES['textage-tag'])),
             utility.load_from_file(os.path.join(self._FILE_PATH, self._FILES['song-info'])),
             utility.load_from_file(os.path.join(self._FILE_PATH, self._FILES['chart-info'])),
-            utility.requests_get(self._URLS['titletbl'], headers=self._lastmodified_header),
-            utility.requests_get(self._URLS['actbl'], headers=self._lastmodified_header)
+            utility.requests_get(self._URLS['titletbl'], headers=dict(titletbl_header)),
+            utility.requests_get(self._URLS['actbl'], headers=dict(titletbl_header)),
+            utility.load_from_file(os.path.join(self._FILE_PATH, self._FILES['reverse-normalized-title-inf']))
         )
+        # AC収録を優先した曲名逆引き
         self._reversed_normalized_title_dict = results[0]
+        # INF収録を優先した曲名逆引き
+        self._reversed_normalized_title_inf_dict = results[10]
         self._reverse_textage_tag_dict = results[1]
         self._all_dict = results[2]
         self._normalized_title_dict = results[3]
@@ -202,36 +226,12 @@ class textage_data:
                         continue
                     else:
                         # 曲名が衝突する場合、ACやINFに収録されている方を優先する
-                        if normalized_title in self._reversed_normalized_title_dict and self._reversed_normalized_title_dict[normalized_title] != id:
-                            the_priority = 0
-                            other_priority = 0
-                            other_id = self._reversed_normalized_title_dict[self._encodeNormalizedTitleKey(normalized_title)]
-                            other_key = self._textage_tag_dict[str(other_id)]
-                            if in_ac:
-                                the_priority += 2
-                            if in_inf:
-                                the_priority += 1
-                            if self._chart_info_dict[str(other_id)]['in_ac']:
-                                other_priority += 2
-                            if self._chart_info_dict[str(other_id)]['in_inf']:
-                                other_priority += 1
-                            # 優先度比較
-                            if the_priority > other_priority:
-                                self._reversed_normalized_title_dict[self._encodeNormalizedTitleKey(normalized_title)] = id
-                                self._logging.debug(other_key + ' is same title with ' + key)
-                            elif the_priority < other_priority:
-                                self._logging.debug(key + ' is same title with ' + other_key)
-                                continue
-                            else:
-                                # 優先度が同じ場合はidが大きい方を優先
-                                if id > other_id:
-                                    self._reversed_normalized_title_dict[self._encodeNormalizedTitleKey(normalized_title)] = id
-                                    self._logging.debug(other_key + ' is same title with ' + key)
-                                else:
-                                    self._logging.debug(key + ' is same title with ' + other_key)
-                                    continue
-                        else:
-                            self._reversed_normalized_title_dict[self._encodeNormalizedTitleKey(normalized_title)] = id
+                        # (AC優先/INF優先の逆引きをそれぞれ更新し、どちらでも採用されなかった場合のみスキップする)
+                        title_key = self._encodeNormalizedTitleKey(normalized_title)
+                        adopted_ac = self._register_reverse_title(self._reversed_normalized_title_dict, title_key, id, key, in_ac, in_inf, prefer_inf=False)
+                        adopted_inf = self._register_reverse_title(self._reversed_normalized_title_inf_dict, title_key, id, key, in_ac, in_inf, prefer_inf=True)
+                        if not adopted_ac and not adopted_inf:
+                            continue
                         # その他データを成形して保持
                         self._reverse_textage_tag_dict[key] = id
                         self._normalized_title_dict[id_str] = normalized_title
@@ -398,6 +398,7 @@ class textage_data:
         # ファイルに保存
         await asyncio.gather(
             utility.save_to_file(self._reversed_normalized_title_dict, os.path.join(self._FILE_PATH, self._FILES['reverse-normalized-title'])),
+            utility.save_to_file(self._reversed_normalized_title_inf_dict, os.path.join(self._FILE_PATH, self._FILES['reverse-normalized-title-inf'])),
             utility.save_to_file(self._reverse_textage_tag_dict, os.path.join(self._FILE_PATH, self._FILES['reverse-textage-tag'])),
             utility.save_to_file(self._normalized_title_dict, os.path.join(self._FILE_PATH, self._FILES['normalized-title'])),
             utility.save_to_file(self._title_dict, os.path.join(self._FILE_PATH, self._FILES['title'])),
@@ -415,10 +416,41 @@ class textage_data:
         else:
             self._logging.info('No Change.')
 
+    # 曲名逆引きへの登録（曲名が衝突する場合は優先度で判定する）
+    # prefer_inf=FalseはAC収録を優先、prefer_inf=TrueはINF収録を優先する
+    # 戻り値: 逆引きに採用された場合True
+    def _register_reverse_title(self, reverse_dict, title_key, id, key, in_ac, in_inf, prefer_inf):
+        if not title_key in reverse_dict or reverse_dict[title_key] == id:
+            reverse_dict[title_key] = id
+            return True
+        other_id = reverse_dict[title_key]
+        other_id_str = str(other_id)
+        other_key = self._textage_tag_dict.get(other_id_str, other_id_str)
+        other_info = self._chart_info_dict.get(other_id_str, {})
+        the_priority = self._get_title_priority(in_ac, in_inf, prefer_inf)
+        other_priority = self._get_title_priority(other_info.get('in_ac', False), other_info.get('in_inf', False), prefer_inf)
+        # 優先度比較（優先度が同じ場合はidが大きい方を優先）
+        if the_priority > other_priority or (the_priority == other_priority and id > other_id):
+            reverse_dict[title_key] = id
+            self._logging.debug(other_key + ' is same title with ' + key)
+            return True
+        self._logging.debug(key + ' is same title with ' + other_key)
+        return False
+
+    # 曲名衝突時の優先度
+    @staticmethod
+    def _get_title_priority(in_ac, in_inf, prefer_inf):
+        if prefer_inf:
+            return (2 if in_inf else 0) + (1 if in_ac else 0)
+        return (2 if in_ac else 0) + (1 if in_inf else 0)
+
     # 曲名からidを取得する
-    def get_song_id(self, title):
+    # prefer_inf=Trueの場合、同名曲はINFINITAS収録の曲を優先する（デフォルトはAC収録の曲を優先）
+    def get_song_id(self, title, prefer_inf=False):
         title = manualdata_loader.normalize_title(title)
         ascii_title = self._encodeNormalizedTitleKey(title)
+        if prefer_inf and ascii_title in self._reversed_normalized_title_inf_dict:
+            return self._reversed_normalized_title_inf_dict[ascii_title]
         if ascii_title in self._reversed_normalized_title_dict:
             return self._reversed_normalized_title_dict[ascii_title]
         else:
