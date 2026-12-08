@@ -22,6 +22,11 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write  # gh-pagesへのpushに必要
+      pages: write     # GitHub Pagesへのデプロイに必要
+      id-token: write  # GitHub Pagesへのデプロイ時の認証に必要
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     # daily/weeklyが同時に走ってもgh-pagesへのpushが競合しないよう、途中で止めずに順番に実行する
     concurrency:
       group: update-table
@@ -72,6 +77,7 @@ jobs:
           cp -rf ./public/* ./dist
           uv run --locked python "./src/${TARGET}.py"
 
+      # 次回実行時に前回のデータを引き継ぐため、gh-pagesブランチにも保存する
       - name: Push gh-pages branch
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
@@ -79,3 +85,13 @@ jobs:
           publish_dir: ./dist
           user_name: 'github-actions[bot]'
           user_email: 'github-actions[bot]@users.noreply.github.com'
+
+      # GitHub Pagesへの公開（リポジトリ設定のPagesのSourceを「GitHub Actions」にしておく必要がある）
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ./dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
