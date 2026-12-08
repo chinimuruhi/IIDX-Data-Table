@@ -3151,13 +3151,13 @@
 	},
 	{
 		"difficulty": "H",
-		"id": 1254,
+		"id": 1253,
 		"snj_id": "12048-5-0",
 		"value": 8.5
 	},
 	{
 		"difficulty": "A",
-		"id": 1254,
+		"id": 1253,
 		"snj_id": "12048-7-0",
 		"value": 9.0
 	},
@@ -5629,13 +5629,13 @@
 	},
 	{
 		"difficulty": "H",
-		"id": 1712,
+		"id": 1711,
 		"snj_id": "17006-5-0",
 		"value": 8.5
 	},
 	{
 		"difficulty": "A",
-		"id": 1712,
+		"id": 1711,
 		"snj_id": "17006-7-0",
 		"value": 10.2
 	},
@@ -6187,13 +6187,13 @@
 	},
 	{
 		"difficulty": "H",
-		"id": 1768,
+		"id": 1767,
 		"snj_id": "61008-5-0",
 		"value": 9.3
 	},
 	{
 		"difficulty": "A",
-		"id": 1768,
+		"id": 1767,
 		"snj_id": "61008-7-1",
 		"value": 10.7
 	},
@@ -23961,7 +23961,7 @@
 		"difficulty": "A",
 		"id": 3453,
 		"snj_id": "34055-7-0",
-		"value": 12.0
+		"value": 12.2
 	},
 	{
 		"difficulty": "H",
@@ -23973,7 +23973,7 @@
 		"difficulty": "A",
 		"id": 3450,
 		"snj_id": "34052-7-0",
-		"value": 11.0
+		"value": 11.8
 	},
 	{
 		"difficulty": "H",
@@ -23997,7 +23997,7 @@
 		"difficulty": "A",
 		"id": 3455,
 		"snj_id": "34057-7-0",
-		"value": 12.0
+		"value": 12.3
 	},
 	{
 		"difficulty": "H",
@@ -24069,7 +24069,7 @@
 		"difficulty": "A",
 		"id": 3452,
 		"snj_id": "34054-7-0",
-		"value": 11.0
+		"value": 11.8
 	},
 	{
 		"difficulty": "H",
@@ -24357,7 +24357,7 @@
 		"difficulty": "A",
 		"id": 3451,
 		"snj_id": "34053-7-0",
-		"value": 12.0
+		"value": 12.3
 	},
 	{
 		"difficulty": "H",

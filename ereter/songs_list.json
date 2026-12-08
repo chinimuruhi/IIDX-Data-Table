@@ -15,14 +15,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.0,
+		"ec_diff": 0.9,
 		"exh_diff": 7.6,
 		"hc_diff": 4.1,
 		"id": 3199
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 0.9,
+		"ec_diff": 1.0,
 		"exh_diff": 8.0,
 		"hc_diff": 3.5,
 		"id": 2396
@@ -57,9 +57,9 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 0.8,
+		"ec_diff": 1.0,
 		"exh_diff": 7.8,
-		"hc_diff": 3.8,
+		"hc_diff": 3.9,
 		"id": 3006
 	},
 	{
@@ -136,7 +136,7 @@
 		"difficulty": "A",
 		"ec_diff": 0.9,
 		"exh_diff": 7.8,
-		"hc_diff": 3.2,
+		"hc_diff": 3.3,
 		"id": 2721
 	},
 	{
@@ -150,12 +150,12 @@
 		"difficulty": "A",
 		"ec_diff": 0.9,
 		"exh_diff": 8.0,
-		"hc_diff": 2.7,
+		"hc_diff": 2.8,
 		"id": 1746
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 0.9,
+		"ec_diff": 1.0,
 		"exh_diff": 9.3,
 		"hc_diff": 5.5,
 		"id": 2038
@@ -169,7 +169,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 0.9,
+		"ec_diff": 0.8,
 		"exh_diff": 7.9,
 		"hc_diff": 4.1,
 		"id": 3172
@@ -177,15 +177,15 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 1.0,
-		"exh_diff": 7.5,
-		"hc_diff": 3.8,
+		"exh_diff": 7.4,
+		"hc_diff": 3.6,
 		"id": 3141
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 0.9,
 		"exh_diff": 7.7,
-		"hc_diff": 3.3,
+		"hc_diff": 3.2,
 		"id": 2446
 	},
 	{
@@ -211,7 +211,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 8.1,
+		"ec_diff": 8.0,
 		"exh_diff": 13.5,
 		"hc_diff": 10.8,
 		"id": 2368
@@ -225,9 +225,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.0,
+		"ec_diff": 0.9,
 		"exh_diff": 9.0,
-		"hc_diff": 3.6,
+		"hc_diff": 3.7,
 		"id": 2374
 	},
 	{
@@ -241,7 +241,7 @@
 		"difficulty": "A",
 		"ec_diff": 1.3,
 		"exh_diff": 9.5,
-		"hc_diff": 5.6,
+		"hc_diff": 5.7,
 		"id": 3185
 	},
 	{
@@ -253,7 +253,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 9.1,
+		"ec_diff": 9.0,
 		"exh_diff": 13.8,
 		"hc_diff": 11.6,
 		"id": 1503
@@ -268,7 +268,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 1.2,
-		"exh_diff": 10.0,
+		"exh_diff": 10.1,
 		"hc_diff": 5.8,
 		"id": 3910
 	},
@@ -289,7 +289,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 1.0,
-		"exh_diff": 7.9,
+		"exh_diff": 7.8,
 		"hc_diff": 4.1,
 		"id": 3192
 	},
@@ -297,12 +297,12 @@
 		"difficulty": "A",
 		"ec_diff": 1.3,
 		"exh_diff": 10.9,
-		"hc_diff": 6.7,
+		"hc_diff": 6.8,
 		"id": 1310
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.2,
+		"ec_diff": 1.1,
 		"exh_diff": 10.1,
 		"hc_diff": 6.3,
 		"id": 2587
@@ -330,7 +330,7 @@
 	},
 	{
 		"difficulty": "H",
-		"ec_diff": 1.7,
+		"ec_diff": 1.5,
 		"exh_diff": 11.1,
 		"hc_diff": 6.9,
 		"id": 310
@@ -339,7 +339,7 @@
 		"difficulty": "A",
 		"ec_diff": 3.9,
 		"exh_diff": 12.7,
-		"hc_diff": 8.8,
+		"hc_diff": 8.7,
 		"id": 310
 	},
 	{
@@ -358,7 +358,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 2.5,
+		"ec_diff": 2.6,
 		"exh_diff": 10.9,
 		"hc_diff": 7.6,
 		"id": 1320
@@ -386,7 +386,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.2,
+		"ec_diff": 1.1,
 		"exh_diff": 9.3,
 		"hc_diff": 5.5,
 		"id": 2366
@@ -416,12 +416,12 @@
 		"difficulty": "A",
 		"ec_diff": 1.5,
 		"exh_diff": 8.8,
-		"hc_diff": 5.3,
+		"hc_diff": 5.4,
 		"id": 3317
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.1,
+		"ec_diff": 2.0,
 		"exh_diff": 9.2,
 		"hc_diff": 6.0,
 		"id": 2566
@@ -513,8 +513,15 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 1.2,
-		"exh_diff": 9.5,
+		"exh_diff": 9.4,
 		"hc_diff": 5.2,
+		"id": 2430
+	},
+	{
+		"difficulty": "L",
+		"ec_diff": 6.8,
+		"exh_diff": 13.0,
+		"hc_diff": 10.2,
 		"id": 2430
 	},
 	{
@@ -526,9 +533,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.1,
+		"ec_diff": 1.0,
 		"exh_diff": 9.4,
-		"hc_diff": 5.4,
+		"hc_diff": 5.3,
 		"id": 2240
 	},
 	{
@@ -548,15 +555,15 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 1.2,
-		"exh_diff": 9.6,
-		"hc_diff": 6.4,
+		"exh_diff": 9.7,
+		"hc_diff": 6.3,
 		"id": 3327
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 0.8,
+		"ec_diff": 0.7,
 		"exh_diff": 8.4,
-		"hc_diff": 4.3,
+		"hc_diff": 4.4,
 		"id": 3236
 	},
 	{
@@ -570,12 +577,12 @@
 		"difficulty": "A",
 		"ec_diff": 1.0,
 		"exh_diff": 9.3,
-		"hc_diff": 4.8,
+		"hc_diff": 4.7,
 		"id": 2873
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.7,
+		"ec_diff": 1.6,
 		"exh_diff": 8.2,
 		"hc_diff": 4.6,
 		"id": 1656
@@ -584,12 +591,12 @@
 		"difficulty": "L",
 		"ec_diff": 1.4,
 		"exh_diff": 9.3,
-		"hc_diff": 6.0,
+		"hc_diff": 5.9,
 		"id": 1655
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.4,
+		"ec_diff": 1.3,
 		"exh_diff": 9.3,
 		"hc_diff": 5.6,
 		"id": 2069
@@ -612,7 +619,7 @@
 		"difficulty": "L",
 		"ec_diff": 6.2,
 		"exh_diff": 11.4,
-		"hc_diff": 8.5,
+		"hc_diff": 8.6,
 		"id": 1941
 	},
 	{
@@ -638,7 +645,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.2,
+		"ec_diff": 1.1,
 		"exh_diff": 8.3,
 		"hc_diff": 5.0,
 		"id": 2491
@@ -653,7 +660,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 1.0,
-		"exh_diff": 9.1,
+		"exh_diff": 9.0,
 		"hc_diff": 4.7,
 		"id": 3143
 	},
@@ -701,7 +708,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.3,
+		"ec_diff": 2.2,
 		"exh_diff": 9.3,
 		"hc_diff": 5.8,
 		"id": 2823
@@ -717,15 +724,22 @@
 		"difficulty": "L",
 		"ec_diff": 4.2,
 		"exh_diff": 9.4,
-		"hc_diff": 6.3,
+		"hc_diff": 6.4,
 		"id": 2172
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.7,
+		"ec_diff": 1.6,
 		"exh_diff": 10.0,
 		"hc_diff": 6.6,
 		"id": 2349
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 3.5,
+		"exh_diff": 10.4,
+		"hc_diff": 7.1,
+		"id": 3404
 	},
 	{
 		"difficulty": "A",
@@ -736,7 +750,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.0,
+		"ec_diff": 5.9,
 		"exh_diff": 11.9,
 		"hc_diff": 9.2,
 		"id": 2135
@@ -752,21 +766,28 @@
 		"difficulty": "A",
 		"ec_diff": 1.3,
 		"exh_diff": 8.6,
-		"hc_diff": 5.6,
+		"hc_diff": 5.5,
 		"id": 2867
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.2,
+		"ec_diff": 1.7,
+		"exh_diff": 10.3,
+		"hc_diff": 6.8,
+		"id": 3406
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 3.3,
 		"exh_diff": 11.0,
 		"hc_diff": 7.5,
 		"id": 1512
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 7.9,
+		"ec_diff": 7.8,
 		"exh_diff": 12.7,
-		"hc_diff": 10.5,
+		"hc_diff": 10.3,
 		"id": 1512
 	},
 	{
@@ -827,9 +848,9 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.8,
+		"ec_diff": 6.9,
 		"exh_diff": 11.6,
-		"hc_diff": 9.2,
+		"hc_diff": 9.1,
 		"id": 2690
 	},
 	{
@@ -849,20 +870,20 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 3.2,
-		"exh_diff": 9.9,
-		"hc_diff": 6.5,
+		"exh_diff": 10.0,
+		"hc_diff": 6.6,
 		"id": 1915
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.6,
-		"exh_diff": 10.6,
-		"hc_diff": 7.0,
+		"ec_diff": 2.3,
+		"exh_diff": 10.5,
+		"hc_diff": 7.1,
 		"id": 103099
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.6,
+		"ec_diff": 1.5,
 		"exh_diff": 9.6,
 		"hc_diff": 6.4,
 		"id": 1729
@@ -876,14 +897,21 @@
 	},
 	{
 		"difficulty": "A",
+		"ec_diff": 2.8,
+		"exh_diff": 9.5,
+		"hc_diff": 5.9,
+		"id": 3436
+	},
+	{
+		"difficulty": "A",
 		"ec_diff": 1.2,
 		"exh_diff": 8.9,
-		"hc_diff": 5.0,
+		"hc_diff": 5.1,
 		"id": 1947
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.7,
+		"ec_diff": 2.8,
 		"exh_diff": 10.6,
 		"hc_diff": 7.0,
 		"id": 1423
@@ -897,7 +925,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.5,
+		"ec_diff": 2.4,
 		"exh_diff": 9.8,
 		"hc_diff": 6.5,
 		"id": 3116
@@ -920,7 +948,7 @@
 		"difficulty": "A",
 		"ec_diff": 2.1,
 		"exh_diff": 9.3,
-		"hc_diff": 5.5,
+		"hc_diff": 5.6,
 		"id": 931
 	},
 	{
@@ -932,7 +960,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.5,
+		"ec_diff": 2.6,
 		"exh_diff": 10.5,
 		"hc_diff": 5.7,
 		"id": 3312
@@ -940,55 +968,55 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 2.1,
-		"exh_diff": 9.3,
-		"hc_diff": 6.2,
+		"exh_diff": 9.4,
+		"hc_diff": 6.1,
 		"id": 3012
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.1,
-		"exh_diff": 9.8,
-		"hc_diff": 5.9,
+		"ec_diff": 2.4,
+		"exh_diff": 9.9,
+		"hc_diff": 6.0,
 		"id": 3257
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 1.4,
 		"exh_diff": 10.2,
-		"hc_diff": 6.3,
+		"hc_diff": 6.4,
 		"id": 2197
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.8,
+		"ec_diff": 3.7,
 		"exh_diff": 10.3,
 		"hc_diff": 7.1,
 		"id": 1877
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.5,
+		"ec_diff": 1.4,
 		"exh_diff": 9.8,
 		"hc_diff": 6.3,
 		"id": 2691
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.5,
+		"ec_diff": 2.6,
 		"exh_diff": 9.7,
 		"hc_diff": 5.9,
 		"id": 3062
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.6,
+		"ec_diff": 3.7,
 		"exh_diff": 10.5,
 		"hc_diff": 7.1,
 		"id": 2947
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.0,
+		"ec_diff": 1.9,
 		"exh_diff": 9.9,
 		"hc_diff": 6.2,
 		"id": 2683
@@ -1002,8 +1030,15 @@
 	},
 	{
 		"difficulty": "A",
+		"ec_diff": 2.7,
+		"exh_diff": 9.3,
+		"hc_diff": 6.0,
+		"id": 3412
+	},
+	{
+		"difficulty": "A",
 		"ec_diff": 1.1,
-		"exh_diff": 9.5,
+		"exh_diff": 9.4,
 		"hc_diff": 5.5,
 		"id": 2557
 	},
@@ -1016,14 +1051,14 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 1.7,
+		"ec_diff": 1.6,
 		"exh_diff": 10.7,
-		"hc_diff": 7.0,
+		"hc_diff": 7.1,
 		"id": 1612
 	},
 	{
 		"difficulty": "H",
-		"ec_diff": 2.5,
+		"ec_diff": 2.6,
 		"exh_diff": 10.5,
 		"hc_diff": 6.5,
 		"id": 516
@@ -1037,8 +1072,8 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.6,
-		"exh_diff": 8.7,
+		"ec_diff": 1.5,
+		"exh_diff": 8.8,
 		"hc_diff": 5.2,
 		"id": 2747
 	},
@@ -1051,7 +1086,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.1,
+		"ec_diff": 3.2,
 		"exh_diff": 10.8,
 		"hc_diff": 7.3,
 		"id": 1842
@@ -1065,7 +1100,7 @@
 	},
 	{
 		"difficulty": "H",
-		"ec_diff": 1.3,
+		"ec_diff": 1.2,
 		"exh_diff": 9.2,
 		"hc_diff": 4.0,
 		"id": 1439
@@ -1079,9 +1114,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.7,
+		"ec_diff": 1.9,
 		"exh_diff": 10.5,
-		"hc_diff": 6.7,
+		"hc_diff": 6.8,
 		"id": 3294
 	},
 	{
@@ -1093,24 +1128,17 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.1,
+		"ec_diff": 3.2,
 		"exh_diff": 11.2,
 		"hc_diff": 7.9,
 		"id": 2480
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.4,
+		"ec_diff": 1.3,
 		"exh_diff": 9.8,
 		"hc_diff": 6.1,
 		"id": 2727
-	},
-	{
-		"difficulty": "A",
-		"ec_diff": 4.0,
-		"exh_diff": 10.4,
-		"hc_diff": 6.9,
-		"id": 3195
 	},
 	{
 		"difficulty": "A",
@@ -1123,7 +1151,7 @@
 		"difficulty": "L",
 		"ec_diff": 11.6,
 		"exh_diff": 13.9,
-		"hc_diff": 12.7,
+		"hc_diff": 12.6,
 		"id": 1849
 	},
 	{
@@ -1144,7 +1172,7 @@
 		"difficulty": "A",
 		"ec_diff": 1.2,
 		"exh_diff": 9.0,
-		"hc_diff": 5.7,
+		"hc_diff": 5.6,
 		"id": 2814
 	},
 	{
@@ -1163,7 +1191,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.2,
+		"ec_diff": 2.3,
 		"exh_diff": 13.5,
 		"hc_diff": 10.7,
 		"id": 2066
@@ -1177,14 +1205,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.0,
+		"ec_diff": 1.9,
 		"exh_diff": 9.6,
 		"hc_diff": 6.1,
 		"id": 1556
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.3,
+		"ec_diff": 2.4,
 		"exh_diff": 11.1,
 		"hc_diff": 7.2,
 		"id": 1865
@@ -1233,14 +1261,14 @@
 	},
 	{
 		"difficulty": "H",
-		"ec_diff": 2.6,
+		"ec_diff": 2.7,
 		"exh_diff": 10.2,
 		"hc_diff": 6.5,
 		"id": 745
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.0,
+		"ec_diff": 4.9,
 		"exh_diff": 11.7,
 		"hc_diff": 8.3,
 		"id": 745
@@ -1261,7 +1289,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.7,
+		"ec_diff": 3.8,
 		"exh_diff": 10.9,
 		"hc_diff": 7.3,
 		"id": 2589
@@ -1276,7 +1304,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 3.4,
-		"exh_diff": 10.8,
+		"exh_diff": 10.9,
 		"hc_diff": 7.4,
 		"id": 2101
 	},
@@ -1290,7 +1318,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 2.4,
-		"exh_diff": 10.7,
+		"exh_diff": 10.6,
 		"hc_diff": 6.5,
 		"id": 1904
 	},
@@ -1298,12 +1326,12 @@
 		"difficulty": "L",
 		"ec_diff": 4.9,
 		"exh_diff": 11.2,
-		"hc_diff": 8.3,
+		"hc_diff": 8.2,
 		"id": 2153
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.6,
+		"ec_diff": 4.5,
 		"exh_diff": 9.7,
 		"hc_diff": 6.3,
 		"id": 3203
@@ -1311,7 +1339,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 3.3,
-		"exh_diff": 10.5,
+		"exh_diff": 10.4,
 		"hc_diff": 7.3,
 		"id": 2249
 	},
@@ -1345,23 +1373,23 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.6,
+		"ec_diff": 3.7,
 		"exh_diff": 10.3,
-		"hc_diff": 7.2,
+		"hc_diff": 7.1,
 		"id": 2306
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.4,
+		"ec_diff": 3.5,
 		"exh_diff": 10.9,
 		"hc_diff": 7.4,
 		"id": 3075
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.2,
+		"ec_diff": 4.1,
 		"exh_diff": 10.2,
-		"hc_diff": 7.0,
+		"hc_diff": 7.1,
 		"id": 3307
 	},
 	{
@@ -1387,14 +1415,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.2,
+		"ec_diff": 5.1,
 		"exh_diff": 11.8,
 		"hc_diff": 8.2,
 		"id": 1724
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.1,
+		"ec_diff": 5.0,
 		"exh_diff": 10.1,
 		"hc_diff": 7.2,
 		"id": 2668
@@ -1408,30 +1436,30 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.4,
+		"ec_diff": 2.5,
 		"exh_diff": 10.3,
 		"hc_diff": 6.7,
 		"id": 2788
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.6,
+		"ec_diff": 2.7,
 		"exh_diff": 11.0,
-		"hc_diff": 7.4,
+		"hc_diff": 7.3,
 		"id": 3110
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.2,
+		"ec_diff": 3.3,
 		"exh_diff": 11.2,
-		"hc_diff": 7.5,
+		"hc_diff": 7.4,
 		"id": 1213
 	},
 	{
 		"difficulty": "L",
 		"ec_diff": 6.8,
 		"exh_diff": 11.9,
-		"hc_diff": 9.5,
+		"hc_diff": 9.6,
 		"id": 1213
 	},
 	{
@@ -1443,14 +1471,21 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.0,
-		"exh_diff": 10.0,
+		"ec_diff": 4.1,
+		"exh_diff": 9.9,
 		"hc_diff": 6.8,
 		"id": 2645
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.3,
+		"ec_diff": 3.9,
+		"exh_diff": 10.6,
+		"hc_diff": 7.4,
+		"id": 3439
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 3.4,
 		"exh_diff": 11.4,
 		"hc_diff": 7.6,
 		"id": 2910
@@ -1471,9 +1506,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.4,
-		"exh_diff": 10.0,
-		"hc_diff": 7.0,
+		"ec_diff": 4.3,
+		"exh_diff": 9.9,
+		"hc_diff": 6.9,
 		"id": 3049
 	},
 	{
@@ -1514,62 +1549,62 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 2.2,
-		"exh_diff": 9.4,
+		"exh_diff": 9.3,
 		"hc_diff": 6.4,
 		"id": 3070
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.3,
+		"ec_diff": 5.1,
 		"exh_diff": 10.0,
 		"hc_diff": 7.4,
 		"id": 3354
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 3.7,
+		"ec_diff": 3.6,
 		"exh_diff": 10.3,
 		"hc_diff": 7.3,
 		"id": 1622
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.2,
+		"ec_diff": 4.4,
 		"exh_diff": 10.5,
-		"hc_diff": 7.2,
+		"hc_diff": 7.3,
 		"id": 2616
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.3,
+		"ec_diff": 4.4,
 		"exh_diff": 9.1,
 		"hc_diff": 5.7,
 		"id": 1032
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.0,
+		"ec_diff": 2.2,
 		"exh_diff": 10.4,
 		"hc_diff": 6.8,
 		"id": 3095
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.6,
+		"ec_diff": 2.4,
 		"exh_diff": 10.4,
-		"hc_diff": 7.1,
+		"hc_diff": 7.2,
 		"id": 2798
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.3,
+		"ec_diff": 4.2,
 		"exh_diff": 10.0,
 		"hc_diff": 6.9,
 		"id": 2340
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.2,
+		"ec_diff": 3.1,
 		"exh_diff": 10.5,
 		"hc_diff": 7.0,
 		"id": 1996
@@ -1590,28 +1625,28 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.2,
+		"ec_diff": 3.1,
 		"exh_diff": 11.6,
 		"hc_diff": 7.8,
 		"id": 3057
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 3.0,
-		"exh_diff": 10.0,
+		"ec_diff": 3.2,
+		"exh_diff": 10.1,
 		"hc_diff": 7.2,
 		"id": 3284
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.0,
+		"ec_diff": 3.1,
 		"exh_diff": 10.2,
 		"hc_diff": 7.0,
 		"id": 2136
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.7,
+		"ec_diff": 3.8,
 		"exh_diff": 11.5,
 		"hc_diff": 8.3,
 		"id": 3980
@@ -1619,43 +1654,43 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 4.0,
-		"exh_diff": 10.9,
+		"exh_diff": 10.8,
 		"hc_diff": 8.3,
 		"id": 113
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.0,
+		"ec_diff": 2.9,
 		"exh_diff": 10.2,
 		"hc_diff": 7.2,
 		"id": 3225
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 5.4,
+		"ec_diff": 5.3,
 		"exh_diff": 10.4,
 		"hc_diff": 7.6,
 		"id": 1235
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.3,
+		"ec_diff": 3.2,
 		"exh_diff": 10.4,
 		"hc_diff": 7.3,
 		"id": 3194
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.0,
+		"ec_diff": 3.1,
 		"exh_diff": 10.0,
 		"hc_diff": 6.6,
 		"id": 2261
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.6,
+		"ec_diff": 3.5,
 		"exh_diff": 9.7,
-		"hc_diff": 6.9,
+		"hc_diff": 6.8,
 		"id": 2978
 	},
 	{
@@ -1676,7 +1711,7 @@
 		"difficulty": "A",
 		"ec_diff": 3.8,
 		"exh_diff": 10.1,
-		"hc_diff": 7.1,
+		"hc_diff": 7.0,
 		"id": 2218
 	},
 	{
@@ -1688,14 +1723,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.5,
-		"exh_diff": 9.5,
+		"ec_diff": 2.6,
+		"exh_diff": 9.6,
 		"hc_diff": 6.0,
 		"id": 2426
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.8,
+		"ec_diff": 3.9,
 		"exh_diff": 12.4,
 		"hc_diff": 8.1,
 		"id": 446
@@ -1709,9 +1744,16 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.8,
+		"ec_diff": 4.0,
+		"exh_diff": 10.4,
+		"hc_diff": 7.0,
+		"id": 3195
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 1.9,
 		"exh_diff": 11.0,
-		"hc_diff": 5.8,
+		"hc_diff": 5.7,
 		"id": 2536
 	},
 	{
@@ -1723,8 +1765,8 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.7,
-		"exh_diff": 10.3,
+		"ec_diff": 2.5,
+		"exh_diff": 10.2,
 		"hc_diff": 6.6,
 		"id": 2198
 	},
@@ -1758,7 +1800,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.6,
+		"ec_diff": 3.7,
 		"exh_diff": 11.2,
 		"hc_diff": 7.8,
 		"id": 1341
@@ -1772,9 +1814,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.4,
+		"ec_diff": 3.3,
 		"exh_diff": 10.5,
-		"hc_diff": 7.6,
+		"hc_diff": 7.5,
 		"id": 3228
 	},
 	{
@@ -1800,7 +1842,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.7,
+		"ec_diff": 3.6,
 		"exh_diff": 10.9,
 		"hc_diff": 7.1,
 		"id": 2539
@@ -1823,7 +1865,7 @@
 		"difficulty": "L",
 		"ec_diff": 4.6,
 		"exh_diff": 10.4,
-		"hc_diff": 7.3,
+		"hc_diff": 7.2,
 		"id": 2990
 	},
 	{
@@ -1835,8 +1877,8 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.5,
-		"exh_diff": 9.7,
+		"ec_diff": 1.4,
+		"exh_diff": 9.6,
 		"hc_diff": 6.3,
 		"id": 3190
 	},
@@ -1844,19 +1886,26 @@
 		"difficulty": "A",
 		"ec_diff": 3.6,
 		"exh_diff": 9.5,
-		"hc_diff": 6.3,
+		"hc_diff": 6.2,
 		"id": 2494
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 1.5,
+		"ec_diff": 2.4,
+		"exh_diff": 9.7,
+		"hc_diff": 6.2,
+		"id": 103424
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 1.6,
 		"exh_diff": 10.5,
 		"hc_diff": 6.6,
 		"id": 3150
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 3.3,
+		"ec_diff": 3.1,
 		"exh_diff": 10.3,
 		"hc_diff": 7.1,
 		"id": 3069
@@ -1898,16 +1947,16 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.2,
+		"ec_diff": 5.1,
 		"exh_diff": 11.7,
-		"hc_diff": 8.9,
+		"hc_diff": 9.0,
 		"id": 4044
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.8,
+		"ec_diff": 5.7,
 		"exh_diff": 11.8,
-		"hc_diff": 8.7,
+		"hc_diff": 8.6,
 		"id": 4047
 	},
 	{
@@ -1919,8 +1968,8 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.7,
-		"exh_diff": 11.0,
+		"ec_diff": 5.6,
+		"exh_diff": 10.9,
 		"hc_diff": 8.0,
 		"id": 2501
 	},
@@ -1933,7 +1982,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.0,
+		"ec_diff": 5.9,
 		"exh_diff": 10.6,
 		"hc_diff": 7.8,
 		"id": 2955
@@ -1956,7 +2005,7 @@
 		"difficulty": "A",
 		"ec_diff": 4.6,
 		"exh_diff": 11.2,
-		"hc_diff": 8.2,
+		"hc_diff": 8.1,
 		"id": 2149
 	},
 	{
@@ -1968,14 +2017,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.4,
+		"ec_diff": 4.3,
 		"exh_diff": 11.2,
 		"hc_diff": 7.9,
 		"id": 2901
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.4,
+		"ec_diff": 4.1,
 		"exh_diff": 10.6,
 		"hc_diff": 7.7,
 		"id": 2596
@@ -1983,15 +2032,15 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 4.3,
-		"exh_diff": 10.0,
+		"exh_diff": 9.9,
 		"hc_diff": 6.9,
 		"id": 2363
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.4,
+		"ec_diff": 3.1,
 		"exh_diff": 10.4,
-		"hc_diff": 7.2,
+		"hc_diff": 7.3,
 		"id": 3279
 	},
 	{
@@ -2003,9 +2052,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.0,
+		"ec_diff": 3.9,
 		"exh_diff": 10.7,
-		"hc_diff": 7.6,
+		"hc_diff": 7.5,
 		"id": 2859
 	},
 	{
@@ -2046,7 +2095,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 5.6,
-		"exh_diff": 10.8,
+		"exh_diff": 10.7,
 		"hc_diff": 8.1,
 		"id": 4053
 	},
@@ -2054,14 +2103,14 @@
 		"difficulty": "A",
 		"ec_diff": 3.6,
 		"exh_diff": 10.8,
-		"hc_diff": 7.4,
+		"hc_diff": 7.3,
 		"id": 2345
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 4.5,
 		"exh_diff": 9.9,
-		"hc_diff": 7.2,
+		"hc_diff": 7.1,
 		"id": 2248
 	},
 	{
@@ -2073,14 +2122,21 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 4.9,
+		"ec_diff": 4.8,
 		"exh_diff": 11.1,
 		"hc_diff": 8.2,
 		"id": 3092
 	},
 	{
+		"difficulty": "L",
+		"ec_diff": 3.4,
+		"exh_diff": 10.5,
+		"hc_diff": 7.3,
+		"id": 2703
+	},
+	{
 		"difficulty": "A",
-		"ec_diff": 4.9,
+		"ec_diff": 4.8,
 		"exh_diff": 11.4,
 		"hc_diff": 8.4,
 		"id": 2648
@@ -2089,19 +2145,19 @@
 		"difficulty": "A",
 		"ec_diff": 5.0,
 		"exh_diff": 11.3,
-		"hc_diff": 7.8,
+		"hc_diff": 7.7,
 		"id": 2476
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 5.1,
 		"exh_diff": 10.6,
-		"hc_diff": 8.0,
+		"hc_diff": 7.9,
 		"id": 3243
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.0,
+		"ec_diff": 3.9,
 		"exh_diff": 11.3,
 		"hc_diff": 7.9,
 		"id": 2997
@@ -2122,7 +2178,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.0,
+		"ec_diff": 3.9,
 		"exh_diff": 11.4,
 		"hc_diff": 8.0,
 		"id": 1796
@@ -2131,13 +2187,13 @@
 		"difficulty": "A",
 		"ec_diff": 5.2,
 		"exh_diff": 11.6,
-		"hc_diff": 8.7,
+		"hc_diff": 8.6,
 		"id": 2105
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 4.4,
-		"exh_diff": 11.6,
+		"exh_diff": 11.5,
 		"hc_diff": 8.2,
 		"id": 2515
 	},
@@ -2166,12 +2222,12 @@
 		"difficulty": "A",
 		"ec_diff": 5.3,
 		"exh_diff": 11.1,
-		"hc_diff": 7.9,
+		"hc_diff": 7.8,
 		"id": 2905
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.6,
+		"ec_diff": 5.5,
 		"exh_diff": 11.4,
 		"hc_diff": 8.4,
 		"id": 2471
@@ -2185,14 +2241,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.2,
+		"ec_diff": 5.1,
 		"exh_diff": 11.4,
 		"hc_diff": 8.3,
 		"id": 2834
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.8,
+		"ec_diff": 5.9,
 		"exh_diff": 10.3,
 		"hc_diff": 7.5,
 		"id": 3245
@@ -2206,14 +2262,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.1,
+		"ec_diff": 5.2,
 		"exh_diff": 10.2,
 		"hc_diff": 7.4,
 		"id": 3295
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.5,
+		"ec_diff": 4.4,
 		"exh_diff": 10.5,
 		"hc_diff": 7.5,
 		"id": 1912
@@ -2250,12 +2306,12 @@
 		"difficulty": "A",
 		"ec_diff": 5.7,
 		"exh_diff": 11.9,
-		"hc_diff": 9.0,
+		"hc_diff": 8.9,
 		"id": 1727
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.6,
+		"ec_diff": 5.5,
 		"exh_diff": 11.7,
 		"hc_diff": 8.8,
 		"id": 2073
@@ -2270,7 +2326,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 8.0,
-		"exh_diff": 13.5,
+		"exh_diff": 13.4,
 		"hc_diff": 10.9,
 		"id": 1119
 	},
@@ -2304,14 +2360,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.4,
+		"ec_diff": 5.3,
 		"exh_diff": 9.6,
 		"hc_diff": 6.8,
 		"id": 2682
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.5,
+		"ec_diff": 5.6,
 		"exh_diff": 12.4,
 		"hc_diff": 10.0,
 		"id": 3367
@@ -2339,14 +2395,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.2,
-		"exh_diff": 10.9,
+		"ec_diff": 6.1,
+		"exh_diff": 10.8,
 		"hc_diff": 8.1,
 		"id": 2574
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.0,
+		"ec_diff": 5.1,
 		"exh_diff": 11.8,
 		"hc_diff": 8.7,
 		"id": 1219
@@ -2354,13 +2410,13 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 8.3,
-		"exh_diff": 12.2,
+		"exh_diff": 12.3,
 		"hc_diff": 10.3,
 		"id": 1219
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.4,
+		"ec_diff": 5.3,
 		"exh_diff": 10.8,
 		"hc_diff": 7.7,
 		"id": 2875
@@ -2369,7 +2425,7 @@
 		"difficulty": "A",
 		"ec_diff": 5.1,
 		"exh_diff": 10.8,
-		"hc_diff": 7.4,
+		"hc_diff": 7.3,
 		"id": 2158
 	},
 	{
@@ -2396,7 +2452,7 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 5.7,
-		"exh_diff": 11.0,
+		"exh_diff": 10.9,
 		"hc_diff": 8.2,
 		"id": 1918
 	},
@@ -2409,7 +2465,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.6,
+		"ec_diff": 4.5,
 		"exh_diff": 11.1,
 		"hc_diff": 8.2,
 		"id": 2767
@@ -2444,14 +2500,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.7,
-		"exh_diff": 10.7,
-		"hc_diff": 7.7,
+		"ec_diff": 4.3,
+		"exh_diff": 10.6,
+		"hc_diff": 7.6,
 		"id": 3395
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.5,
+		"ec_diff": 4.3,
 		"exh_diff": 10.3,
 		"hc_diff": 7.3,
 		"id": 3349
@@ -2558,7 +2614,7 @@
 		"difficulty": "A",
 		"ec_diff": 5.0,
 		"exh_diff": 10.8,
-		"hc_diff": 7.4,
+		"hc_diff": 7.5,
 		"id": 3299
 	},
 	{
@@ -2570,16 +2626,16 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 3.6,
+		"ec_diff": 3.4,
 		"exh_diff": 10.5,
 		"hc_diff": 7.2,
 		"id": 2812
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.4,
+		"ec_diff": 4.3,
 		"exh_diff": 11.7,
-		"hc_diff": 8.2,
+		"hc_diff": 8.1,
 		"id": 2922
 	},
 	{
@@ -2598,22 +2654,22 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.7,
+		"ec_diff": 4.6,
 		"exh_diff": 10.9,
 		"hc_diff": 7.7,
 		"id": 2477
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.7,
+		"ec_diff": 5.6,
 		"exh_diff": 10.5,
 		"hc_diff": 7.5,
 		"id": 2568
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.7,
-		"exh_diff": 11.7,
+		"ec_diff": 2.8,
+		"exh_diff": 11.6,
 		"hc_diff": 7.8,
 		"id": 2661
 	},
@@ -2640,7 +2696,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.3,
+		"ec_diff": 4.2,
 		"exh_diff": 10.2,
 		"hc_diff": 7.5,
 		"id": 3251
@@ -2654,21 +2710,21 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.6,
+		"ec_diff": 3.7,
 		"exh_diff": 10.1,
-		"hc_diff": 6.9,
+		"hc_diff": 6.8,
 		"id": 1537
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 2.4,
+		"ec_diff": 2.5,
 		"exh_diff": 11.2,
 		"hc_diff": 6.8,
 		"id": 2748
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.2,
+		"ec_diff": 4.1,
 		"exh_diff": 10.4,
 		"hc_diff": 7.2,
 		"id": 2581
@@ -2677,7 +2733,7 @@
 		"difficulty": "A",
 		"ec_diff": 5.1,
 		"exh_diff": 10.7,
-		"hc_diff": 7.8,
+		"hc_diff": 7.7,
 		"id": 2493
 	},
 	{
@@ -2717,7 +2773,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.4,
+		"ec_diff": 5.3,
 		"exh_diff": 9.9,
 		"hc_diff": 7.2,
 		"id": 3175
@@ -2733,7 +2789,7 @@
 		"difficulty": "A",
 		"ec_diff": 3.9,
 		"exh_diff": 10.2,
-		"hc_diff": 7.2,
+		"hc_diff": 7.1,
 		"id": 1097
 	},
 	{
@@ -2746,7 +2802,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 5.7,
-		"exh_diff": 11.5,
+		"exh_diff": 11.4,
 		"hc_diff": 8.1,
 		"id": 3024
 	},
@@ -2759,14 +2815,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.3,
+		"ec_diff": 4.2,
 		"exh_diff": 10.1,
 		"hc_diff": 7.3,
 		"id": 2259
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.8,
+		"ec_diff": 5.7,
 		"exh_diff": 10.7,
 		"hc_diff": 8.0,
 		"id": 2879
@@ -2781,13 +2837,13 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 5.6,
-		"exh_diff": 10.8,
+		"exh_diff": 10.7,
 		"hc_diff": 8.0,
 		"id": 2926
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.5,
+		"ec_diff": 3.1,
 		"exh_diff": 10.5,
 		"hc_diff": 7.1,
 		"id": 3374
@@ -2822,9 +2878,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.1,
+		"ec_diff": 3.9,
 		"exh_diff": 10.4,
-		"hc_diff": 7.3,
+		"hc_diff": 7.4,
 		"id": 3168
 	},
 	{
@@ -2833,6 +2889,13 @@
 		"exh_diff": 11.6,
 		"hc_diff": 8.7,
 		"id": 1858
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 4.1,
+		"exh_diff": 10.9,
+		"hc_diff": 8.3,
+		"id": 3420
 	},
 	{
 		"difficulty": "A",
@@ -2851,22 +2914,22 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 4.9,
-		"exh_diff": 10.2,
+		"exh_diff": 10.1,
 		"hc_diff": 7.2,
 		"id": 4019
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 4.9,
-		"exh_diff": 12.1,
+		"exh_diff": 12.0,
 		"hc_diff": 8.3,
 		"id": 2059
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.8,
+		"ec_diff": 5.7,
 		"exh_diff": 12.4,
-		"hc_diff": 9.4,
+		"hc_diff": 9.3,
 		"id": 3362
 	},
 	{
@@ -2885,7 +2948,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.2,
+		"ec_diff": 5.1,
 		"exh_diff": 10.3,
 		"hc_diff": 7.7,
 		"id": 3336
@@ -2893,28 +2956,28 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 3.9,
-		"exh_diff": 9.8,
+		"exh_diff": 9.7,
 		"hc_diff": 6.8,
 		"id": 3152
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 3.4,
-		"exh_diff": 10.1,
-		"hc_diff": 6.9,
+		"ec_diff": 3.2,
+		"exh_diff": 10.0,
+		"hc_diff": 6.8,
 		"id": 3378
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.5,
-		"exh_diff": 10.8,
-		"hc_diff": 7.6,
+		"ec_diff": 4.6,
+		"exh_diff": 10.9,
+		"hc_diff": 7.7,
 		"id": 3379
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 4.0,
-		"exh_diff": 10.8,
+		"exh_diff": 10.7,
 		"hc_diff": 7.6,
 		"id": 2251
 	},
@@ -2936,7 +2999,7 @@
 		"difficulty": "A",
 		"ec_diff": 4.7,
 		"exh_diff": 10.8,
-		"hc_diff": 7.9,
+		"hc_diff": 7.8,
 		"id": 2274
 	},
 	{
@@ -2948,14 +3011,14 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 3.9,
-		"exh_diff": 11.1,
+		"ec_diff": 4.0,
+		"exh_diff": 11.0,
 		"hc_diff": 7.8,
 		"id": 3133
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.9,
+		"ec_diff": 4.8,
 		"exh_diff": 11.6,
 		"hc_diff": 8.5,
 		"id": 3067
@@ -2966,6 +3029,13 @@
 		"exh_diff": 11.0,
 		"hc_diff": 7.9,
 		"id": 2665
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 5.5,
+		"exh_diff": 10.7,
+		"hc_diff": 7.8,
+		"id": 3425
 	},
 	{
 		"difficulty": "L",
@@ -2984,7 +3054,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 4.1,
-		"exh_diff": 10.8,
+		"exh_diff": 10.9,
 		"hc_diff": 7.7,
 		"id": 2819
 	},
@@ -3020,7 +3090,7 @@
 		"difficulty": "A",
 		"ec_diff": 4.1,
 		"exh_diff": 9.4,
-		"hc_diff": 6.6,
+		"hc_diff": 6.5,
 		"id": 2226
 	},
 	{
@@ -3032,7 +3102,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.9,
+		"ec_diff": 4.8,
 		"exh_diff": 11.1,
 		"hc_diff": 8.0,
 		"id": 2655
@@ -3054,7 +3124,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 4.3,
-		"exh_diff": 11.0,
+		"exh_diff": 10.9,
 		"hc_diff": 7.6,
 		"id": 3186
 	},
@@ -3069,12 +3139,12 @@
 		"difficulty": "L",
 		"ec_diff": 4.4,
 		"exh_diff": 10.3,
-		"hc_diff": 7.6,
+		"hc_diff": 7.5,
 		"id": 2051
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.1,
+		"ec_diff": 7.0,
 		"exh_diff": 11.3,
 		"hc_diff": 8.9,
 		"id": 3325
@@ -3088,9 +3158,9 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.2,
-		"exh_diff": 12.7,
-		"hc_diff": 9.3,
+		"ec_diff": 6.1,
+		"exh_diff": 12.5,
+		"hc_diff": 9.2,
 		"id": 2744
 	},
 	{
@@ -3109,7 +3179,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.1,
+		"ec_diff": 6.0,
 		"exh_diff": 11.5,
 		"hc_diff": 8.6,
 		"id": 2969
@@ -3125,12 +3195,12 @@
 		"difficulty": "L",
 		"ec_diff": 5.6,
 		"exh_diff": 11.4,
-		"hc_diff": 8.3,
+		"hc_diff": 8.4,
 		"id": 2102
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.0,
+		"ec_diff": 5.9,
 		"exh_diff": 11.3,
 		"hc_diff": 8.3,
 		"id": 2492
@@ -3144,8 +3214,8 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.7,
-		"exh_diff": 11.6,
+		"ec_diff": 5.6,
+		"exh_diff": 11.7,
 		"hc_diff": 8.6,
 		"id": 3351
 	},
@@ -3158,14 +3228,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.5,
+		"ec_diff": 6.4,
 		"exh_diff": 10.6,
 		"hc_diff": 8.2,
 		"id": 3345
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.9,
+		"ec_diff": 6.8,
 		"exh_diff": 11.2,
 		"hc_diff": 8.8,
 		"id": 2877
@@ -3187,7 +3257,7 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 5.4,
-		"exh_diff": 11.0,
+		"exh_diff": 11.1,
 		"hc_diff": 8.3,
 		"id": 1205
 	},
@@ -3201,7 +3271,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 5.3,
-		"exh_diff": 10.7,
+		"exh_diff": 10.6,
 		"hc_diff": 7.9,
 		"id": 3343
 	},
@@ -3221,7 +3291,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 7.4,
+		"ec_diff": 7.3,
 		"exh_diff": 12.2,
 		"hc_diff": 9.6,
 		"id": 2254
@@ -3242,7 +3312,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.6,
+		"ec_diff": 5.4,
+		"exh_diff": 11.9,
+		"hc_diff": 9.2,
+		"id": 3405
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 6.5,
 		"exh_diff": 11.5,
 		"hc_diff": 8.8,
 		"id": 2555
@@ -3251,26 +3328,26 @@
 		"difficulty": "L",
 		"ec_diff": 11.4,
 		"exh_diff": 13.9,
-		"hc_diff": 12.7,
+		"hc_diff": 12.6,
 		"id": 2555
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.0,
+		"ec_diff": 4.9,
 		"exh_diff": 10.3,
 		"hc_diff": 7.7,
 		"id": 3206
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.6,
-		"exh_diff": 10.6,
-		"hc_diff": 8.1,
+		"ec_diff": 5.2,
+		"exh_diff": 10.5,
+		"hc_diff": 7.9,
 		"id": 3397
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.9,
+		"ec_diff": 5.8,
 		"exh_diff": 11.8,
 		"hc_diff": 9.0,
 		"id": 3209
@@ -3300,7 +3377,7 @@
 		"difficulty": "A",
 		"ec_diff": 7.2,
 		"exh_diff": 12.0,
-		"hc_diff": 9.9,
+		"hc_diff": 9.8,
 		"id": 2276
 	},
 	{
@@ -3312,7 +3389,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.0,
+		"ec_diff": 5.9,
 		"exh_diff": 11.3,
 		"hc_diff": 8.7,
 		"id": 2608
@@ -3320,14 +3397,14 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 6.7,
-		"exh_diff": 11.4,
-		"hc_diff": 8.9,
+		"exh_diff": 11.3,
+		"hc_diff": 8.8,
 		"id": 2253
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 7.2,
-		"exh_diff": 11.9,
+		"exh_diff": 11.8,
 		"hc_diff": 9.4,
 		"id": 2252
 	},
@@ -3340,7 +3417,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.5,
+		"ec_diff": 6.4,
 		"exh_diff": 11.3,
 		"hc_diff": 8.8,
 		"id": 3298
@@ -3354,7 +3431,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.5,
+		"ec_diff": 6.6,
 		"exh_diff": 11.1,
 		"hc_diff": 8.4,
 		"id": 2984
@@ -3370,7 +3447,7 @@
 		"difficulty": "L",
 		"ec_diff": 10.1,
 		"exh_diff": 13.8,
-		"hc_diff": 12.1,
+		"hc_diff": 12.2,
 		"id": 1516
 	},
 	{
@@ -3391,14 +3468,14 @@
 		"difficulty": "A",
 		"ec_diff": 7.4,
 		"exh_diff": 11.2,
-		"hc_diff": 9.0,
+		"hc_diff": 8.9,
 		"id": 4031
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.4,
+		"ec_diff": 6.3,
 		"exh_diff": 12.5,
-		"hc_diff": 9.0,
+		"hc_diff": 9.1,
 		"id": 3377
 	},
 	{
@@ -3412,13 +3489,13 @@
 		"difficulty": "A",
 		"ec_diff": 6.5,
 		"exh_diff": 12.0,
-		"hc_diff": 9.3,
+		"hc_diff": 9.4,
 		"id": 3264
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.2,
-		"exh_diff": 11.6,
+		"ec_diff": 6.1,
+		"exh_diff": 11.5,
 		"hc_diff": 8.9,
 		"id": 2180
 	},
@@ -3438,16 +3515,16 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 7.3,
-		"exh_diff": 11.8,
-		"hc_diff": 9.4,
+		"ec_diff": 7.1,
+		"exh_diff": 11.7,
+		"hc_diff": 9.3,
 		"id": 3156
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.8,
-		"exh_diff": 12.8,
-		"hc_diff": 10.2,
+		"ec_diff": 7.6,
+		"exh_diff": 12.9,
+		"hc_diff": 10.0,
 		"id": 2399
 	},
 	{
@@ -3459,7 +3536,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 5.2,
+		"ec_diff": 5.0,
 		"exh_diff": 10.8,
 		"hc_diff": 7.8,
 		"id": 826
@@ -3502,7 +3579,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 6.6,
-		"exh_diff": 11.2,
+		"exh_diff": 11.1,
 		"hc_diff": 8.8,
 		"id": 3242
 	},
@@ -3537,7 +3614,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 6.1,
-		"exh_diff": 11.4,
+		"exh_diff": 11.3,
 		"hc_diff": 8.8,
 		"id": 3274
 	},
@@ -3558,7 +3635,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 7.4,
-		"exh_diff": 12.6,
+		"exh_diff": 12.5,
 		"hc_diff": 9.8,
 		"id": 2044
 	},
@@ -3601,14 +3678,14 @@
 		"difficulty": "A",
 		"ec_diff": 7.3,
 		"exh_diff": 12.1,
-		"hc_diff": 9.6,
+		"hc_diff": 9.5,
 		"id": 2660
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 7.0,
 		"exh_diff": 11.6,
-		"hc_diff": 9.1,
+		"hc_diff": 9.0,
 		"id": 2976
 	},
 	{
@@ -3627,7 +3704,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.9,
+		"ec_diff": 5.8,
 		"exh_diff": 11.7,
 		"hc_diff": 8.7,
 		"id": 1964
@@ -3648,14 +3725,14 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 11.7,
+		"ec_diff": 11.5,
 		"exh_diff": 13.9,
 		"hc_diff": 12.9,
 		"id": 1745
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.2,
+		"ec_diff": 6.3,
 		"exh_diff": 11.1,
 		"hc_diff": 8.4,
 		"id": 2321
@@ -3669,9 +3746,9 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.3,
+		"ec_diff": 6.2,
 		"exh_diff": 10.7,
-		"hc_diff": 8.1,
+		"hc_diff": 8.0,
 		"id": 1046
 	},
 	{
@@ -3704,7 +3781,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.6,
+		"ec_diff": 6.5,
 		"exh_diff": 12.1,
 		"hc_diff": 9.5,
 		"id": 2964
@@ -3718,7 +3795,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.9,
+		"ec_diff": 6.8,
 		"exh_diff": 12.6,
 		"hc_diff": 9.6,
 		"id": 2597
@@ -3761,7 +3838,14 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 7.0,
-		"exh_diff": 12.6,
+		"exh_diff": 11.9,
+		"hc_diff": 9.6,
+		"id": 103419
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 7.0,
+		"exh_diff": 12.7,
 		"hc_diff": 10.2,
 		"id": 2729
 	},
@@ -3774,14 +3858,14 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 7.4,
+		"ec_diff": 7.5,
 		"exh_diff": 12.5,
 		"hc_diff": 10.2,
 		"id": 1548
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.0,
+		"ec_diff": 5.9,
 		"exh_diff": 11.4,
 		"hc_diff": 8.5,
 		"id": 3187
@@ -3803,14 +3887,14 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 7.3,
-		"exh_diff": 11.3,
+		"exh_diff": 11.2,
 		"hc_diff": 9.0,
 		"id": 101643
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 6.5,
-		"exh_diff": 11.6,
+		"exh_diff": 11.5,
 		"hc_diff": 8.8,
 		"id": 2056
 	},
@@ -3844,9 +3928,9 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 5.8,
+		"ec_diff": 5.7,
 		"exh_diff": 11.4,
-		"hc_diff": 8.8,
+		"hc_diff": 8.7,
 		"id": 1501
 	},
 	{
@@ -3858,7 +3942,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.2,
+		"ec_diff": 6.1,
 		"exh_diff": 12.9,
 		"hc_diff": 9.5,
 		"id": 4009
@@ -3893,7 +3977,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 9.2,
+		"ec_diff": 9.1,
 		"exh_diff": 13.3,
 		"hc_diff": 11.1,
 		"id": 2177
@@ -3942,8 +4026,8 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.0,
-		"exh_diff": 11.5,
+		"ec_diff": 5.9,
+		"exh_diff": 11.4,
 		"hc_diff": 8.6,
 		"id": 2381
 	},
@@ -3958,7 +4042,7 @@
 		"difficulty": "L",
 		"ec_diff": 7.2,
 		"exh_diff": 11.7,
-		"hc_diff": 9.5,
+		"hc_diff": 9.4,
 		"id": 3029
 	},
 	{
@@ -3977,9 +4061,9 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.6,
+		"ec_diff": 6.5,
 		"exh_diff": 11.1,
-		"hc_diff": 8.6,
+		"hc_diff": 8.5,
 		"id": 3061
 	},
 	{
@@ -3993,7 +4077,7 @@
 		"difficulty": "A",
 		"ec_diff": 7.5,
 		"exh_diff": 12.7,
-		"hc_diff": 10.2,
+		"hc_diff": 10.1,
 		"id": 2457
 	},
 	{
@@ -4033,8 +4117,8 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 5.6,
-		"exh_diff": 10.7,
+		"ec_diff": 5.5,
+		"exh_diff": 10.6,
 		"hc_diff": 7.9,
 		"id": 2983
 	},
@@ -4054,16 +4138,23 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.6,
-		"exh_diff": 11.5,
+		"ec_diff": 7.1,
+		"exh_diff": 11.2,
+		"hc_diff": 8.7,
+		"id": 3441
+	},
+	{
+		"difficulty": "A",
+		"ec_diff": 6.5,
+		"exh_diff": 11.4,
 		"hc_diff": 8.8,
 		"id": 3137
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 6.3,
-		"exh_diff": 11.9,
-		"hc_diff": 9.0,
+		"ec_diff": 6.2,
+		"exh_diff": 11.8,
+		"hc_diff": 8.9,
 		"id": 2595
 	},
 	{
@@ -4096,7 +4187,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.8,
+		"ec_diff": 4.7,
 		"exh_diff": 12.5,
 		"hc_diff": 9.0,
 		"id": 1863
@@ -4146,7 +4237,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 6.3,
-		"exh_diff": 11.9,
+		"exh_diff": 11.8,
 		"hc_diff": 9.1,
 		"id": 3366
 	},
@@ -4167,20 +4258,20 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 7.8,
-		"exh_diff": 12.6,
+		"exh_diff": 12.5,
 		"hc_diff": 10.2,
 		"id": 2228
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 4.9,
+		"ec_diff": 4.8,
 		"exh_diff": 10.9,
 		"hc_diff": 7.7,
 		"id": 102867
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.3,
+		"ec_diff": 6.2,
 		"exh_diff": 12.3,
 		"hc_diff": 9.6,
 		"id": 2643
@@ -4188,29 +4279,29 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 8.1,
-		"exh_diff": 12.7,
+		"exh_diff": 12.8,
 		"hc_diff": 10.1,
 		"id": 2868
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.5,
+		"ec_diff": 7.6,
 		"exh_diff": 12.5,
 		"hc_diff": 9.8,
 		"id": 3169
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.8,
-		"exh_diff": 13.1,
-		"hc_diff": 10.6,
+		"ec_diff": 8.7,
+		"exh_diff": 13.0,
+		"hc_diff": 10.5,
 		"id": 3376
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 7.2,
 		"exh_diff": 11.6,
-		"hc_diff": 9.2,
+		"hc_diff": 9.3,
 		"id": 2994
 	},
 	{
@@ -4231,7 +4322,7 @@
 		"difficulty": "L",
 		"ec_diff": 7.8,
 		"exh_diff": 12.5,
-		"hc_diff": 10.1,
+		"hc_diff": 10.0,
 		"id": 1607
 	},
 	{
@@ -4243,7 +4334,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.2,
+		"ec_diff": 8.1,
 		"exh_diff": 12.2,
 		"hc_diff": 10.0,
 		"id": 3174
@@ -4257,14 +4348,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.8,
+		"ec_diff": 7.9,
 		"exh_diff": 11.7,
 		"hc_diff": 9.5,
 		"id": 4068
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.2,
+		"ec_diff": 7.1,
 		"exh_diff": 12.5,
 		"hc_diff": 9.8,
 		"id": 3176
@@ -4285,8 +4376,8 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.2,
-		"exh_diff": 12.2,
+		"ec_diff": 7.0,
+		"exh_diff": 12.1,
 		"hc_diff": 9.5,
 		"id": 3396
 	},
@@ -4294,7 +4385,7 @@
 		"difficulty": "A",
 		"ec_diff": 7.7,
 		"exh_diff": 11.1,
-		"hc_diff": 9.0,
+		"hc_diff": 8.9,
 		"id": 2607
 	},
 	{
@@ -4320,7 +4411,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.8,
+		"ec_diff": 8.7,
 		"exh_diff": 13.6,
 		"hc_diff": 11.4,
 		"id": 3368
@@ -4328,7 +4419,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 8.6,
-		"exh_diff": 13.3,
+		"exh_diff": 13.2,
 		"hc_diff": 10.6,
 		"id": 3363
 	},
@@ -4341,7 +4432,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 8.1,
+		"ec_diff": 8.0,
 		"exh_diff": 13.1,
 		"hc_diff": 10.5,
 		"id": 2260
@@ -4350,7 +4441,7 @@
 		"difficulty": "A",
 		"ec_diff": 6.6,
 		"exh_diff": 12.0,
-		"hc_diff": 9.5,
+		"hc_diff": 9.4,
 		"id": 3268
 	},
 	{
@@ -4362,7 +4453,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.8,
+		"ec_diff": 7.7,
 		"exh_diff": 13.0,
 		"hc_diff": 10.5,
 		"id": 2470
@@ -4384,14 +4475,14 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 7.3,
-		"exh_diff": 12.4,
+		"exh_diff": 12.5,
 		"hc_diff": 9.9,
 		"id": 2139
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 8.0,
-		"exh_diff": 12.6,
+		"exh_diff": 12.5,
 		"hc_diff": 9.9,
 		"id": 2765
 	},
@@ -4425,14 +4516,14 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.6,
+		"ec_diff": 7.7,
 		"exh_diff": 12.0,
 		"hc_diff": 9.7,
 		"id": 427
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.0,
+		"ec_diff": 7.9,
 		"exh_diff": 11.7,
 		"hc_diff": 8.7,
 		"id": 2669
@@ -4482,7 +4573,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 7.1,
-		"exh_diff": 13.1,
+		"exh_diff": 13.2,
 		"hc_diff": 10.1,
 		"id": 2279
 	},
@@ -4490,7 +4581,7 @@
 		"difficulty": "A",
 		"ec_diff": 7.4,
 		"exh_diff": 13.1,
-		"hc_diff": 10.3,
+		"hc_diff": 10.4,
 		"id": 1840
 	},
 	{
@@ -4510,7 +4601,7 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 6.0,
-		"exh_diff": 13.1,
+		"exh_diff": 13.2,
 		"hc_diff": 9.8,
 		"id": 2452
 	},
@@ -4586,14 +4677,14 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 9.2,
+		"ec_diff": 9.3,
 		"exh_diff": 12.8,
 		"hc_diff": 10.2,
 		"id": 1550
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.7,
+		"ec_diff": 7.6,
 		"exh_diff": 12.6,
 		"hc_diff": 10.1,
 		"id": 2055
@@ -4607,7 +4698,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.0,
+		"ec_diff": 8.1,
 		"exh_diff": 12.7,
 		"hc_diff": 10.1,
 		"id": 104060
@@ -4650,8 +4741,8 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 6.7,
-		"exh_diff": 13.3,
-		"hc_diff": 10.2,
+		"exh_diff": 13.4,
+		"hc_diff": 10.1,
 		"id": 2985
 	},
 	{
@@ -4670,14 +4761,14 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 8.9,
-		"exh_diff": 12.9,
+		"ec_diff": 8.7,
+		"exh_diff": 13.0,
 		"hc_diff": 10.3,
 		"id": 2030
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.6,
+		"ec_diff": 7.7,
 		"exh_diff": 13.1,
 		"hc_diff": 10.2,
 		"id": 3348
@@ -4685,13 +4776,13 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 8.0,
-		"exh_diff": 12.7,
+		"exh_diff": 12.6,
 		"hc_diff": 10.3,
 		"id": 2821
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 6.9,
+		"ec_diff": 6.8,
 		"exh_diff": 12.6,
 		"hc_diff": 9.7,
 		"id": 2071
@@ -4705,9 +4796,9 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.7,
-		"exh_diff": 13.1,
-		"hc_diff": 10.7,
+		"ec_diff": 8.5,
+		"exh_diff": 13.0,
+		"hc_diff": 10.6,
 		"id": 2400
 	},
 	{
@@ -4726,10 +4817,10 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.2,
+		"ec_diff": 8.3,
 		"exh_diff": 13.6,
-		"hc_diff": 11.0,
-		"id": 2886
+		"hc_diff": 10.9,
+		"id": 102886
 	},
 	{
 		"difficulty": "A",
@@ -4768,7 +4859,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 7.4,
+		"ec_diff": 7.3,
 		"exh_diff": 12.9,
 		"hc_diff": 10.1,
 		"id": 2286
@@ -4783,7 +4874,7 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 7.1,
-		"exh_diff": 13.0,
+		"exh_diff": 12.9,
 		"hc_diff": 10.1,
 		"id": 2302
 	},
@@ -4798,12 +4889,12 @@
 		"difficulty": "A",
 		"ec_diff": 8.1,
 		"exh_diff": 13.2,
-		"hc_diff": 10.9,
+		"hc_diff": 11.0,
 		"id": 2175
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 7.2,
+		"ec_diff": 7.1,
 		"exh_diff": 12.3,
 		"hc_diff": 9.9,
 		"id": 1938
@@ -4825,15 +4916,15 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 7.4,
-		"exh_diff": 13.1,
+		"exh_diff": 13.0,
 		"hc_diff": 10.4,
 		"id": 2793
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 9.4,
+		"ec_diff": 9.5,
 		"exh_diff": 13.8,
-		"hc_diff": 11.6,
+		"hc_diff": 11.7,
 		"id": 2234
 	},
 	{
@@ -4861,7 +4952,7 @@
 		"difficulty": "A",
 		"ec_diff": 8.9,
 		"exh_diff": 13.5,
-		"hc_diff": 11.1,
+		"hc_diff": 11.0,
 		"id": 2672
 	},
 	{
@@ -4873,7 +4964,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 10.5,
+		"ec_diff": 10.4,
 		"exh_diff": 12.9,
 		"hc_diff": 10.9,
 		"id": 2603
@@ -4902,7 +4993,7 @@
 	{
 		"difficulty": "H",
 		"ec_diff": 8.4,
-		"exh_diff": 13.9,
+		"exh_diff": 14.0,
 		"hc_diff": 11.6,
 		"id": 4027
 	},
@@ -4915,7 +5006,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 9.1,
+		"ec_diff": 9.0,
 		"exh_diff": 12.4,
 		"hc_diff": 10.3,
 		"id": 2588
@@ -4929,14 +5020,14 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 9.1,
-		"exh_diff": 12.9,
+		"ec_diff": 9.0,
+		"exh_diff": 12.8,
 		"hc_diff": 10.7,
 		"id": 2774
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 9.4,
+		"ec_diff": 9.3,
 		"exh_diff": 12.1,
 		"hc_diff": 10.1,
 		"id": 3313
@@ -4978,7 +5069,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 8.3,
+		"ec_diff": 8.2,
 		"exh_diff": 13.5,
 		"hc_diff": 10.8,
 		"id": 3982
@@ -5021,27 +5112,27 @@
 	{
 		"difficulty": "L",
 		"ec_diff": 9.6,
-		"exh_diff": 12.8,
+		"exh_diff": 12.9,
 		"hc_diff": 10.9,
 		"id": 2924
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 10.7,
+		"ec_diff": 10.5,
 		"exh_diff": 13.8,
-		"hc_diff": 11.9,
+		"hc_diff": 11.8,
 		"id": 3398
 	},
 	{
 		"difficulty": "A",
 		"ec_diff": 8.4,
-		"exh_diff": 12.6,
+		"exh_diff": 12.5,
 		"hc_diff": 10.1,
 		"id": 3290
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 8.4,
+		"ec_diff": 8.3,
 		"exh_diff": 12.9,
 		"hc_diff": 10.7,
 		"id": 2631
@@ -5064,21 +5155,21 @@
 		"difficulty": "A",
 		"ec_diff": 9.2,
 		"exh_diff": 13.7,
-		"hc_diff": 11.1,
+		"hc_diff": 11.2,
 		"id": 3292
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.7,
-		"exh_diff": 12.7,
+		"ec_diff": 8.6,
+		"exh_diff": 12.6,
 		"hc_diff": 10.2,
 		"id": 3326
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 8.7,
+		"ec_diff": 8.6,
 		"exh_diff": 13.2,
-		"hc_diff": 10.9,
+		"hc_diff": 10.8,
 		"id": 2878
 	},
 	{
@@ -5126,8 +5217,8 @@
 	{
 		"difficulty": "A",
 		"ec_diff": 9.7,
-		"exh_diff": 13.8,
-		"hc_diff": 11.8,
+		"exh_diff": 13.7,
+		"hc_diff": 11.7,
 		"id": 3177
 	},
 	{
@@ -5209,7 +5300,7 @@
 	},
 	{
 		"difficulty": "L",
-		"ec_diff": 10.7,
+		"ec_diff": 10.6,
 		"exh_diff": 13.7,
 		"hc_diff": 11.9,
 		"id": 1925
@@ -5225,7 +5316,7 @@
 		"difficulty": "A",
 		"ec_diff": 11.6,
 		"exh_diff": 14.2,
-		"hc_diff": 12.9,
+		"hc_diff": 13.0,
 		"id": 3083
 	},
 	{
@@ -5237,7 +5328,7 @@
 	},
 	{
 		"difficulty": "A",
-		"ec_diff": 10.4,
+		"ec_diff": 10.5,
 		"exh_diff": 13.9,
 		"hc_diff": 12.2,
 		"id": 3269
