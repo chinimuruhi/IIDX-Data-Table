@@ -1,4 +1,10 @@
 {
+	"-1": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
 	"3": {
 		"in_leggendaria": false,
 		"in_leggendaria_dp": false,

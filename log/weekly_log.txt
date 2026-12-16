@@ -1,0 +1,61 @@
+2026-12-16 12:05:31,637 weekly:143 _init_titletbl [INFO]: Success in loading actbl.
+2026-12-16 12:05:31,637 weekly:269 _init_titletbl [INFO]: Titletbl was not modified.
+2026-12-16 12:05:32,607 weekly:319 _fetch_scrlist [INFO]: Scrtbl was not modified.
+2026-12-16 12:05:32,958 weekly:361 _fetch_datatbl [INFO]: Success in loading datatbl.
+2026-12-16 12:05:34,747 weekly:92 update [INFO]: Success in loading difficulty_sp11.
+2026-12-16 12:05:34,787 weekly:59 update [ERROR]: Failed to fetch ereter.
+2026-12-16 12:05:34,918 weekly:119 update [INFO]: difficulty_sp12 was not modified.
+2026-12-16 12:05:35,601 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Beast mode[ANOTHER]
+2026-12-16 12:05:35,602 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Brahma[ANOTHER]
+2026-12-16 12:05:35,602 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Breakin' Rules[ANOTHER]
+2026-12-16 12:05:35,602 weekly:88 update [ERROR]: BPIM2 Load Skip(1): CONNECT-[ANOTHER]
+2026-12-16 12:05:35,603 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Dark Fall[ANOTHER]
+2026-12-16 12:05:35,603 weekly:88 update [ERROR]: BPIM2 Load Skip(1): DIAMOND JACKAL[ANOTHER]
+2026-12-16 12:05:35,603 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Drop It[ANOTHER]
+2026-12-16 12:05:35,604 weekly:88 update [ERROR]: BPIM2 Load Skip(1): ILAYZA[ANOTHER]
+2026-12-16 12:05:35,605 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Legendary Treasures[ANOTHER]
+2026-12-16 12:05:35,605 weekly:88 update [ERROR]: BPIM2 Load Skip(1): LIKE A VAMPIRE[ANOTHER]
+2026-12-16 12:05:35,605 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Move UR Body[ANOTHER]
+2026-12-16 12:05:35,606 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Ohayo![ANOTHER]
+2026-12-16 12:05:35,606 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Raspberry Potion (feat.あれたん &amp; ぎゃるのしん☆)[ANOTHER]
+2026-12-16 12:05:35,606 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Raspberry Potion(feat.あれたん♡ & ぎゃるのしん☆)[ANOTHER]
+2026-12-16 12:05:35,606 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Rave lithosphere[ANOTHER]
+2026-12-16 12:05:35,606 weekly:88 update [ERROR]: BPIM2 Load Skip(1): RISING FIRE HAWK[ANOTHER]
+2026-12-16 12:05:35,607 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Scandal[ANOTHER]
+2026-12-16 12:05:35,607 weekly:88 update [ERROR]: BPIM2 Load Skip(1): SEITEN NO TERIYAKI[ANOTHER]
+2026-12-16 12:05:35,607 weekly:88 update [ERROR]: BPIM2 Load Skip(1): Six String Proof[ANOTHER]
+2026-12-16 12:05:35,608 weekly:88 update [ERROR]: BPIM2 Load Skip(1): SUNLiGHT (IIDX Mix)[ANOTHER]
+2026-12-16 12:05:35,608 weekly:88 update [ERROR]: BPIM2 Load Skip(1): U.S.A.[ANOTHER]
+2026-12-16 12:05:35,609 weekly:88 update [ERROR]: BPIM2 Load Skip(1): ガヴリールドロップキック[ANOTHER]
+2026-12-16 12:05:35,609 weekly:88 update [ERROR]: BPIM2 Load Skip(1): ぐだふわエブリデー[ANOTHER]
+2026-12-16 12:05:35,610 weekly:88 update [ERROR]: BPIM2 Load Skip(1): マツケンサンバII[ANOTHER]
+2026-12-16 12:05:35,610 weekly:88 update [ERROR]: BPIM2 Load Skip(1): 令和(1991RAVE REMIX)[ANOTHER]
+2026-12-16 12:05:35,620 weekly:123 update [INFO]: Success in loading bpim2.
+2026-12-16 12:05:36,538 weekly:122 update [INFO]: Success in loading cpi.
+2026-12-16 12:05:36,539 weekly:89 update [INFO]: Success in loading konami.
+2026-12-16 12:05:36,662 weekly:457 get_song_id [ERROR]: BEEFfeat.DJ14(SCRATCHING)(BEEFfeat.DJ14(SCRATCHING)) is not found.
+2026-12-16 12:05:36,662 weekly:220 _title_to_music_id [ERROR]: [konami]:BEEF feat. DJ 14(SCRATCHING)
+2026-12-16 12:05:36,662 weekly:457 get_song_id [ERROR]: Croissant(Croissant) is not found.
+2026-12-16 12:05:36,662 weekly:220 _title_to_music_id [ERROR]: [konami]:Croissant
+2026-12-16 12:05:36,662 weekly:457 get_song_id [ERROR]: ExploreEveryAve.(ExploreEveryAve.) is not found.
+2026-12-16 12:05:36,662 weekly:220 _title_to_music_id [ERROR]: [konami]:Explore Every Ave.
+2026-12-16 12:05:36,662 weekly:457 get_song_id [ERROR]: LiarxGirl(LiarxGirl) is not found.
+2026-12-16 12:05:36,662 weekly:220 _title_to_music_id [ERROR]: [konami]:Liar×Girl
+2026-12-16 12:05:36,662 weekly:457 get_song_id [ERROR]: PONPONPARADE(PONPONPARADE) is not found.
+2026-12-16 12:05:36,662 weekly:220 _title_to_music_id [ERROR]: [konami]:PON☆PON☆PARADE
+2026-12-16 12:05:36,663 weekly:457 get_song_id [ERROR]: splash!(splash!) is not found.
+2026-12-16 12:05:36,663 weekly:220 _title_to_music_id [ERROR]: [konami]:splash!
+2026-12-16 12:05:36,663 weekly:457 get_song_id [ERROR]: voxelstararise(voxelstararise) is not found.
+2026-12-16 12:05:36,663 weekly:220 _title_to_music_id [ERROR]: [konami]:voxel star arise
+2026-12-16 12:05:36,663 weekly:457 get_song_id [ERROR]: スノーホワイト(\u30b9\u30ce\u30fc\u30db\u30ef\u30a4\u30c8) is not found.
+2026-12-16 12:05:36,663 weekly:220 _title_to_music_id [ERROR]: [konami]:スノーホワイト
+2026-12-16 12:05:36,663 weekly:457 get_song_id [ERROR]: 旅の終わりと祝祭の夜(\u65c5\u306e\u7d42\u308f\u308a\u3068\u795d\u796d\u306e\u591c) is not found.
+2026-12-16 12:05:36,663 weekly:220 _title_to_music_id [ERROR]: [konami]:旅の終わりと祝祭の夜
+2026-12-16 12:05:36,663 weekly:457 get_song_id [ERROR]: †渚のリベンジΣ脈あり!?バケェ~ション†(\u2020\u6e1a\u306e\u30ea\u30d9\u30f3\u30b8\u03a3\u8108\u3042\u308a!?\u30d0\u30b1\u30a7~\u30b7\u30e7\u30f3\u2020) is not found.
+2026-12-16 12:05:36,663 weekly:220 _title_to_music_id [ERROR]: [konami]:†渚のリベンジΣ脈あり!?バケェ～ション†
+2026-12-16 12:05:36,663 weekly:457 get_song_id [ERROR]: ネハン(\u30cd\u30cf\u30f3) is not found.
+2026-12-16 12:05:36,663 weekly:220 _title_to_music_id [ERROR]: [konami]:ネハン
+2026-12-16 12:05:36,663 weekly:457 get_song_id [ERROR]: 霖が哭く(\u9716\u304c\u54ed\u304f) is not found.
+2026-12-16 12:05:36,663 weekly:220 _title_to_music_id [ERROR]: [konami]:霖が哭く
+2026-12-16 12:05:36,690 weekly:89 update [INFO]: Success in loading konami.
+2026-12-16 12:05:37,142 weekly:57 update [INFO]: Success in loading ＳＮＪ＠ＫＭＺＳ.

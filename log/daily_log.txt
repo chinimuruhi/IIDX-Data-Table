@@ -1,7 +1,0 @@
-2026-12-16 07:16:38,313 daily:154 _init_titletbl [ERROR]: Failed to fetch actbl.
-2026-12-16 07:16:38,313 daily:155 _init_titletbl [ERROR]: 500
-2026-12-16 07:16:38,313 daily:156 _init_titletbl [ERROR]: 
-2026-12-16 07:16:38,313 daily:272 _init_titletbl [ERROR]: Failed to fetch titletbl.
-2026-12-16 07:16:59,325 daily:322 _fetch_scrlist [ERROR]: Failed to fetch scrtbl.
-2026-12-16 07:16:59,326 daily:367 _fetch_datatbl [ERROR]: Failed to fetch datatbl.
-2026-12-16 07:16:59,535 daily:417 update [INFO]: No Change.

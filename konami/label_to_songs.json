@@ -11490,5 +11490,13 @@
 			"in_leggendaria_dp": false,
 			"in_leggendaria_sp": false
 		}
+	],
+	"49": [
+		{
+			"id": -1,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		}
 	]
 }

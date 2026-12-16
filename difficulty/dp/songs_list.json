@@ -11730,6 +11730,12 @@
 		"value": 10.2
 	},
 	{
+		"difficulty": "L",
+		"id": 2333,
+		"snj_id": "23033-9-0",
+		"value": 12.0
+	},
+	{
 		"difficulty": "H",
 		"id": 2335,
 		"snj_id": "23035-5-0",
@@ -17044,6 +17050,12 @@
 		"id": 2840,
 		"snj_id": "28029-7-0",
 		"value": 9.3
+	},
+	{
+		"difficulty": "L",
+		"id": 2840,
+		"snj_id": "28029-9-0",
+		"value": 11.0
 	},
 	{
 		"difficulty": "H",
