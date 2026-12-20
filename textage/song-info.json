@@ -1264,6 +1264,11 @@
 		"genre": "哀愁ユーロ",
 		"version": 13
 	},
+	"133": {
+		"artist": "BEMANI Sound Team \"牛\"",
+		"genre": "ZODIAC ORACLE 牛",
+		"version": -1
+	},
 	"1330": {
 		"artist": "TЁЯRA underground",
 		"genre": "HYPER J-CORE",
@@ -1313,6 +1318,11 @@
 		"artist": "tiger YAMATO",
 		"genre": "NOISE POP",
 		"version": 13
+	},
+	"134": {
+		"artist": "BEMANI Sound Team \"Expander\"",
+		"genre": "NU SKOOL BREAKS",
+		"version": -1
 	},
 	"1340": {
 		"artist": "dj REMO-CON",
@@ -1364,6 +1374,11 @@
 		"genre": "CUTE POP'S",
 		"version": 13
 	},
+	"135": {
+		"artist": "BEMANI Sound Team \"SYUNN\"",
+		"genre": "16-SQUARE BEATS",
+		"version": -1
+	},
 	"1350": {
 		"artist": "Sota Fujimori",
 		"genre": "FUNK'N JAZZ HOUSE",
@@ -1409,15 +1424,40 @@
 		"genre": "SYMPHONIC EURO",
 		"version": 13
 	},
+	"136": {
+		"artist": "BEMANI Sound Team \"HuΣeR\" feat.ゆきまめ",
+		"genre": "STYLISH FAKER",
+		"version": -1
+	},
 	"1361": {
 		"artist": "NAOKI&Tatsh",
 		"genre": "SUPER RAVE BEAT",
 		"version": 13
 	},
+	"137": {
+		"artist": "キノシタ",
+		"genre": "HIGHSPEED POP",
+		"version": -1
+	},
+	"138": {
+		"artist": "BEMANI Sound Team \"Trance Liquid\"",
+		"genre": "EPIC TRANCE",
+		"version": -1
+	},
+	"139": {
+		"artist": "ああああ",
+		"genre": "HI-SPEED CHIPTUNE",
+		"version": -1
+	},
 	"14": {
 		"artist": "QUADRA",
 		"genre": "DRUMN BASS",
 		"version": 0
+	},
+	"140": {
+		"artist": "RoughSketch",
+		"genre": "FREEZING HARDCORE",
+		"version": -1
 	},
 	"1401": {
 		"artist": "Osamu Kubota",
@@ -1463,6 +1503,11 @@
 		"artist": "jun with TAHIRIH",
 		"genre": "DRAMATIC EURO TRANCE",
 		"version": 14
+	},
+	"141": {
+		"artist": "月船古書堂",
+		"genre": "ANTIQUE MEMORY",
+		"version": -1
 	},
 	"1410": {
 		"artist": "Sota Fujimori feat.cyborg AKEMI",
@@ -1514,6 +1559,11 @@
 		"genre": "PROGRESSIVE",
 		"version": 14
 	},
+	"142": {
+		"artist": "とろピカるサマー☆Prim",
+		"genre": "Hi-CORE",
+		"version": -1
+	},
 	"1420": {
 		"artist": "kors k",
 		"genre": "FILTER HOUSE",
@@ -1559,6 +1609,11 @@
 		"genre": "OLDSKOOL HARDCORE RAVE",
 		"version": 14
 	},
+	"143": {
+		"artist": "Somari",
+		"genre": "J-POP",
+		"version": -1
+	},
 	"1430": {
 		"artist": "NAOKI feat. Becky Lucinda",
 		"genre": "HYPER EUROBEAT",
@@ -1603,6 +1658,11 @@
 		"artist": "good-cool",
 		"genre": "RAVE",
 		"version": 14
+	},
+	"144": {
+		"artist": "Power Of Nature",
+		"genre": "サミダレ",
+		"version": -1
 	},
 	"1440": {
 		"artist": "miru_maki.gjw",
