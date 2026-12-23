@@ -1,10 +1,4 @@
 {
-	"-1": {
-		"in_leggendaria": false,
-		"in_leggendaria_dp": false,
-		"in_leggendaria_sp": false,
-		"label": 49
-	},
 	"3": {
 		"in_leggendaria": false,
 		"in_leggendaria_dp": false,
@@ -418,6 +412,78 @@
 		"in_leggendaria_dp": false,
 		"in_leggendaria_sp": false,
 		"label": 48
+	},
+	"133": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"134": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"135": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"136": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"137": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"138": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"139": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"140": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"141": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"142": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"143": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
+	},
+	"144": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 49
 	},
 	"201": {
 		"in_leggendaria": false,

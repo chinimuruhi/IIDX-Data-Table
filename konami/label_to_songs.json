@@ -11493,7 +11493,73 @@
 	],
 	"49": [
 		{
-			"id": -1,
+			"id": 133,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 134,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 135,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 136,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 137,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 138,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 139,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 140,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 141,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 142,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 143,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
+			"id": 144,
 			"in_leggendaria": false,
 			"in_leggendaria_dp": false,
 			"in_leggendaria_sp": false
