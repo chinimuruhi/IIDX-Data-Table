@@ -4277,6 +4277,12 @@
 			"in_leggendaria_sp": false
 		},
 		{
+			"id": 2806,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
 			"id": 2875,
 			"in_leggendaria": false,
 			"in_leggendaria_dp": false,
@@ -4463,6 +4469,12 @@
 			"in_leggendaria_sp": false
 		},
 		{
+			"id": 3194,
+			"in_leggendaria": false,
+			"in_leggendaria_dp": false,
+			"in_leggendaria_sp": false
+		},
+		{
 			"id": 3121,
 			"in_leggendaria": false,
 			"in_leggendaria_dp": false,
@@ -4493,13 +4505,13 @@
 			"in_leggendaria_sp": false
 		},
 		{
-			"id": 3194,
+			"id": 2804,
 			"in_leggendaria": false,
 			"in_leggendaria_dp": false,
 			"in_leggendaria_sp": false
 		},
 		{
-			"id": 2806,
+			"id": 3175,
 			"in_leggendaria": false,
 			"in_leggendaria_dp": false,
 			"in_leggendaria_sp": false

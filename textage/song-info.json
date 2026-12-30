@@ -10719,6 +10719,11 @@
 		"genre": "HOUSE",
 		"version": 0
 	},
+	"3400": {
+		"artist": "remixed by dj TAKA",
+		"genre": "SPEED CORE",
+		"version": 34
+	},
 	"3401": {
 		"artist": "めめめ",
 		"genre": "HARD DANCE",
@@ -11002,6 +11007,11 @@
 	"3457": {
 		"artist": "テヅカ x otoshi.b",
 		"genre": "ABYSSAL REVERIE",
+		"version": 34
+	},
+	"3458": {
+		"artist": "隣の庭は青い(庭師＋Aoi)",
+		"genre": "HIDDEN ARTS",
 		"version": 34
 	},
 	"35": {

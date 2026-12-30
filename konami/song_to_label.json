@@ -8369,6 +8369,12 @@
 		"in_leggendaria_sp": false,
 		"label": 32
 	},
+	"2804": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 2
+	},
 	"2805": {
 		"in_leggendaria": false,
 		"in_leggendaria_dp": false,
@@ -10246,6 +10252,12 @@
 		"in_leggendaria_dp": false,
 		"in_leggendaria_sp": false,
 		"label": 42
+	},
+	"3175": {
+		"in_leggendaria": false,
+		"in_leggendaria_dp": false,
+		"in_leggendaria_sp": false,
+		"label": 2
 	},
 	"3176": {
 		"in_leggendaria": false,

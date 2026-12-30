@@ -6345,6 +6345,16 @@
 		"id": 1514
 	},
 	{
+		"difficulty": "N",
+		"genre": 3,
+		"id": 1515
+	},
+	{
+		"difficulty": "H",
+		"genre": 3,
+		"id": 1515
+	},
+	{
 		"difficulty": "A",
 		"genre": 3,
 		"id": 1515
@@ -9653,6 +9663,21 @@
 		"difficulty": "A",
 		"genre": 3,
 		"id": 1947
+	},
+	{
+		"difficulty": "N",
+		"genre": 3,
+		"id": 1918
+	},
+	{
+		"difficulty": "H",
+		"genre": 4,
+		"id": 1918
+	},
+	{
+		"difficulty": "A",
+		"genre": 2,
+		"id": 1918
 	},
 	{
 		"difficulty": "L",
